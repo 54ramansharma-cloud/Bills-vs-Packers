@@ -41,9 +41,14 @@ export const metadata: Metadata = {
     template: '%s | Bills vs Packers',
   },
   description:
-    'Independent Buffalo Bills vs Green Bay Packers NFL editorial portal featuring live match scores, Josh Allen and Jordan Love stats, schedules, Lambeau Field weather, and verified news.',
+    'Independent Buffalo Bills vs Green Bay Packers NFL portal featuring live match scores, Josh Allen and Jordan Love stats, schedules, Lambeau Field weather, and verified news.',
   icons: {
-    icon: '/favicon.svg',
+    icon: [
+      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+    shortcut: '/icon.svg',
+    apple: '/apple-icon',
   },
   ...(googleVerification
     ? {
@@ -58,9 +63,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`dark ${inter.variable} ${barlowCondensed.variable} ${jetbrainsMono.variable}`}
+      className={`${inter.variable} ${barlowCondensed.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="flex min-h-screen flex-col overflow-x-hidden bg-navy-950 font-sans text-slate-100 antialiased selection:bg-turf-700 selection:text-white">
+      <body className="flex min-h-screen flex-col overflow-x-hidden bg-skybg font-sans text-slate-900 antialiased selection:bg-crimson-600 selection:text-white">
         <JsonLd data={organizationJsonLd()} />
         <JsonLd data={websiteJsonLd()} />
 
@@ -87,13 +92,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         <Navbar />
 
-        <div className="border-b border-slate-800/70 bg-navy-950 px-4 py-2.5 sm:px-6 lg:px-8">
+        <div className="border-b border-sky-200/80 bg-white/80 px-4 py-2.5 sm:px-6 lg:px-8">
           <AdSlot placement="header" />
         </div>
 
         <main className="flex-1">{children}</main>
 
-        <div className="border-t border-slate-800/70 bg-navy-950 px-4 py-4 sm:px-6 lg:px-8">
+        <div className="border-t border-sky-200/80 bg-white/80 px-4 py-4 sm:px-6 lg:px-8">
           <AdSlot placement="footer" />
         </div>
 

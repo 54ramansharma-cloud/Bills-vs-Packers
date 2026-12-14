@@ -129,21 +129,21 @@ export function TeamComparisonClient({
     }));
 
   return (
-    <section className="border-t border-slate-800/80 py-10">
+    <section className="border-t border-sky-200/80 py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-turf-400">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-crimson-600">
               <BarChart3 className="h-4 w-4" />
               Head-to-Head Metrics
             </div>
-            <h2 className="mt-1 font-display text-2xl font-extrabold uppercase text-white sm:text-3xl">
+            <h2 className="mt-1 font-display text-2xl font-extrabold uppercase text-navy-950 sm:text-3xl">
               Team Comparison
             </h2>
           </div>
 
-          <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-navy-900 px-3 py-1.5 text-xs text-slate-300">
-            <Info className="h-3.5 w-3.5 text-turf-400" />
+          <span className="inline-flex items-center gap-1.5 rounded-lg border border-sky-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-600 shadow-sm">
+            <Info className="h-3.5 w-3.5 text-skylight-600" />
             {hasLive
               ? 'Source: Live Authorized NFL API'
               : verifiedBox
@@ -155,8 +155,8 @@ export function TeamComparisonClient({
         <div className="grid gap-6 lg:grid-cols-2">
           <div className="editorial-card rounded-2xl p-5 sm:p-6">
             <div className="mb-4 flex items-center justify-between text-xs font-bold uppercase tracking-wider">
-              <span className="text-blue-300">Buffalo Bills (BUF)</span>
-              <span className="text-emerald-300">Green Bay Packers (GB)</span>
+              <span className="text-navy-700">Buffalo Bills (BUF)</span>
+              <span className="text-crimson-600">Green Bay Packers (GB)</span>
             </div>
 
             <div className="space-y-4">
@@ -170,16 +170,16 @@ export function TeamComparisonClient({
                 return (
                   <div key={row.label} className="space-y-1.5">
                     <div className="flex items-center justify-between text-xs sm:text-sm">
-                      <span className="font-mono font-bold tabular-nums text-white">{row.bills}</span>
-                      <span className="font-medium text-slate-300">{row.label}</span>
-                      <span className="font-mono font-bold tabular-nums text-emerald-300">
+                      <span className="font-mono font-bold tabular-nums text-navy-700">{row.bills}</span>
+                      <span className="font-semibold text-slate-700">{row.label}</span>
+                      <span className="font-mono font-bold tabular-nums text-crimson-600">
                         {row.packers}
                       </span>
                     </div>
                     {total != null && (
-                      <div className="flex h-2 overflow-hidden rounded-full bg-navy-950">
-                        <div className="bg-blue-600" style={{ width: `${bPct}%` }} />
-                        <div className="bg-turf-500" style={{ width: `${100 - bPct}%` }} />
+                      <div className="flex h-2.5 overflow-hidden rounded-full bg-skylight-100">
+                        <div className="bg-navy-700" style={{ width: `${bPct}%` }} />
+                        <div className="bg-crimson-600" style={{ width: `${100 - bPct}%` }} />
                       </div>
                     )}
                   </div>
@@ -189,10 +189,10 @@ export function TeamComparisonClient({
           </div>
 
           <div className="editorial-card flex flex-col rounded-2xl p-5 sm:p-6">
-            <h3 className="font-display text-xl font-bold uppercase text-white">
+            <h3 className="font-display text-xl font-bold uppercase text-navy-950">
               Offensive Yardage Comparison
             </h3>
-            <p className="mt-1 text-xs text-slate-400">
+            <p className="mt-1 text-xs text-slate-500">
               {hasLive
                 ? 'Live season yardage from authorized NFL API'
                 : `Verified game yardage from ${verifiedBox?.matchDate}`}
@@ -200,20 +200,20 @@ export function TeamComparisonClient({
             <div className="mt-4 h-72 w-full">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={chartData} margin={{ top: 10, right: 16, left: 0, bottom: 8 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                  <XAxis dataKey="metric" stroke="#94a3b8" fontSize={12} />
-                  <YAxis stroke="#94a3b8" fontSize={12} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#dbeafe" />
+                  <XAxis dataKey="metric" stroke="#475569" fontSize={12} />
+                  <YAxis stroke="#475569" fontSize={12} />
                   <Tooltip
                     contentStyle={{
-                      backgroundColor: '#0a1120',
-                      borderColor: '#334155',
+                      backgroundColor: '#ffffff',
+                      borderColor: '#bae6fd',
                       borderRadius: '0.75rem',
-                      color: '#f8fafc',
+                      color: '#0f172a',
                     }}
                   />
                   <Legend />
-                  <Bar dataKey="Bills" fill="#2563EB" radius={[6, 6, 0, 0]} />
-                  <Bar dataKey="Packers" fill="#10B981" radius={[6, 6, 0, 0]} />
+                  <Bar dataKey="Bills" fill="#1D4ED8" radius={[6, 6, 0, 0]} />
+                  <Bar dataKey="Packers" fill="#DC2626" radius={[6, 6, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>

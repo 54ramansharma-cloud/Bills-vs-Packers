@@ -1,13 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
-  <rect width="1200" height="630" fill="#0A1120"/>
-  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#111B31" stroke="#233252" stroke-width="2"/>
-  <line x1="64" y1="452" x2="1136" y2="452" stroke="#1D5C46" stroke-width="2"/>
-  <rect x="120" y="135" width="210" height="210" rx="28" fill="#0F1F44" stroke="#3B82F6" stroke-width="3"/>
-  <text x="225" y="255" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="60">BUF</text>
-  <rect x="870" y="135" width="210" height="210" rx="28" fill="#123026" stroke="#34D399" stroke-width="3"/>
-  <text x="975" y="255" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="60">GB</text>
-  <text x="600" y="190" text-anchor="middle" fill="#34D399" font-family="Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="4">LAMBEAU FIELD • GREEN BAY, WI</text>
-  <text x="600" y="258" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="52">BILLS vs PACKERS</text>
-  <text x="600" y="308" text-anchor="middle" fill="#94A3B8" font-family="Arial,sans-serif" font-weight="600" font-size="22">MATCHUP BRIEFING &amp; STADIUM CONDITIONS</text>
-  <text x="600" y="514" text-anchor="middle" fill="#CBD5E1" font-family="Arial,sans-serif" font-weight="600" font-size="18">INDEPENDENT NFL SPORTS EDITORIAL • VERIFIED DATA</text>
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071738"/>
+      <stop offset="55%" stop-color="#123375"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgSky)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="22" fill="#FFFFFF" fill-opacity="0.96"/>
+  <rect x="64" y="64" width="1072" height="10" rx="5" fill="#DC2626"/>
+  <rect x="118" y="140" width="210" height="210" rx="28" fill="#1D4ED8" stroke="#DC2626" stroke-width="5"/>
+  <text x="223" y="260" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="900" font-size="60">BUF</text>
+  <rect x="872" y="140" width="210" height="210" rx="28" fill="#0B2252" stroke="#38BDF8" stroke-width="5"/>
+  <text x="977" y="260" text-anchor="middle" fill="#38BDF8" font-family="Arial,sans-serif" font-weight="900" font-size="60">GB</text>
+  <text x="600" y="192" text-anchor="middle" fill="#DC2626" font-family="Arial,sans-serif" font-weight="800" font-size="20" letter-spacing="4">LAMBEAU FIELD • GREEN BAY, WI</text>
+  <text x="600" y="260" text-anchor="middle" fill="#071738" font-family="Arial,sans-serif" font-weight="900" font-size="52">BILLS vs PACKERS</text>
+  <text x="600" y="310" text-anchor="middle" fill="#334155" font-family="Arial,sans-serif" font-weight="600" font-size="22">MATCHUP BRIEFING &amp; STADIUM WEATHER</text>
+  <rect x="330" y="452" width="540" height="54" rx="12" fill="#E0F2FE"/>
+  <text x="600" y="486" text-anchor="middle" fill="#0B2252" font-family="Arial,sans-serif" font-weight="700" font-size="18">INDEPENDENT NFL EDITORIAL PORTAL</text>
 </svg>

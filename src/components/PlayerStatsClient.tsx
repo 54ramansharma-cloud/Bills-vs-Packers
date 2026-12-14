@@ -69,21 +69,21 @@ export function PlayerStatsClient({
   }, [playersData]);
 
   return (
-    <section className="border-t border-slate-800/80 py-10">
+    <section className="border-t border-sky-200/80 py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-turf-400">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-crimson-600">
               <Users className="h-4 w-4" />
               Official Team Rosters
             </div>
-            <h2 className="mt-1 font-display text-2xl font-extrabold uppercase text-white sm:text-3xl">
+            <h2 className="mt-1 font-display text-2xl font-extrabold uppercase text-navy-950 sm:text-3xl">
               Player Statistics
             </h2>
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5">
-            <div className="flex rounded-xl border border-slate-700/80 bg-navy-900 p-1">
+            <div className="flex rounded-xl border border-sky-200 bg-white p-1 shadow-sm">
               <button
                 type="button"
                 onClick={() => {
@@ -91,7 +91,9 @@ export function PlayerStatsClient({
                   setPos('ALL');
                 }}
                 className={`rounded-lg px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition-colors ${
-                  team === 'BUF' ? 'bg-blue-700 text-white' : 'text-slate-300 hover:text-white'
+                  team === 'BUF'
+                    ? 'bg-navy-700 text-white'
+                    : 'text-slate-600 hover:text-navy-950'
                 }`}
               >
                 Buffalo Bills
@@ -104,8 +106,8 @@ export function PlayerStatsClient({
                 }}
                 className={`rounded-lg px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition-colors ${
                   team === 'GB'
-                    ? 'bg-turf-900 text-emerald-200 ring-1 ring-turf-500/40'
-                    : 'text-slate-300 hover:text-white'
+                    ? 'bg-crimson-600 text-white'
+                    : 'text-slate-600 hover:text-navy-950'
                 }`}
               >
                 Green Bay Packers
@@ -116,7 +118,7 @@ export function PlayerStatsClient({
               type="button"
               onClick={() => void handleRefresh()}
               disabled={loading}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-navy-900 px-3 py-2 text-xs font-semibold text-slate-200 transition-colors hover:border-turf-400 disabled:opacity-60"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-sky-200 bg-white px-3 py-2 text-xs font-semibold text-navy-900 shadow-sm transition-colors hover:border-navy-700 disabled:opacity-60"
             >
               <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
               Refresh
@@ -125,18 +127,18 @@ export function PlayerStatsClient({
         </div>
 
         {errorMsg && (
-          <div className="mb-4 rounded-xl border border-red-500/40 bg-red-950/40 p-3.5 text-xs text-red-200">
+          <div className="mb-4 rounded-xl border border-crimson-500/40 bg-crimson-50 p-3.5 text-xs text-crimson-700">
             {errorMsg}
           </div>
         )}
 
         {!playersData.available || !teamData ? (
           <div className="editorial-card rounded-2xl p-5 sm:p-8">
-            <div className="flex items-start gap-3 rounded-xl border border-slate-700 bg-navy-950/80 p-4 text-sm text-slate-200">
-              <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-turf-400" />
+            <div className="flex items-start gap-3 rounded-xl border border-sky-200 bg-skylight-50 p-4 text-sm text-slate-700">
+              <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-crimson-600" />
               <div>
-                <h3 className="font-semibold text-white">Authorized NFL Roster Feed Required</h3>
-                <p className="mt-1 text-xs leading-relaxed text-slate-300 sm:text-sm">
+                <h3 className="font-bold text-navy-950">Authorized NFL Roster Feed Required</h3>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
                   {playersData.message ||
                     'Player statistics are fetched strictly on demand from the authorized NFL API with no database and no invented numbers.'}
                 </p>
@@ -151,14 +153,14 @@ export function PlayerStatsClient({
                 { name: 'Dalton Kincaid', team: 'Buffalo Bills', role: 'TE • #86' },
               ].map((p) => (
                 <div key={p.name} className="editorial-subcard rounded-xl p-4">
-                  <div className="text-xs font-semibold uppercase tracking-wider text-turf-400">
+                  <div className="text-xs font-bold uppercase tracking-wider text-skylight-600">
                     {p.team}
                   </div>
-                  <div className="mt-1 font-display text-xl font-bold uppercase text-white">
+                  <div className="mt-1 font-display text-xl font-bold uppercase text-navy-950">
                     {p.name}
                   </div>
-                  <div className="text-xs text-slate-400">{p.role}</div>
-                  <div className="mt-3 border-t border-slate-800 pt-2.5 text-xs text-slate-400">
+                  <div className="text-xs font-medium text-slate-500">{p.role}</div>
+                  <div className="mt-3 border-t border-sky-200 pt-2.5 text-xs text-slate-500">
                     Live statistics populate when SPORTRADAR_API_KEY is active.
                   </div>
                 </div>
@@ -171,31 +173,35 @@ export function PlayerStatsClient({
               <div className="mb-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                 {spotlights.map((p) => (
                   <div key={p.id} className="editorial-card rounded-xl p-4">
-                    <div className="flex items-center justify-between text-xs text-slate-400">
+                    <div className="flex items-center justify-between text-xs text-slate-500">
                       <span>{p.position || 'NFL'}</span>
-                      <span className="font-mono font-bold text-turf-400">#{p.jersey || '--'}</span>
+                      <span className="font-mono font-bold text-crimson-600">#{p.jersey || '--'}</span>
                     </div>
-                    <h3 className="mt-1 font-display text-xl font-bold uppercase text-white">
+                    <h3 className="mt-1 font-display text-xl font-bold uppercase text-navy-950">
                       {p.name}
                     </h3>
-                    <dl className="mt-3 grid grid-cols-2 gap-2 border-t border-slate-800 pt-3 text-xs">
+                    <dl className="mt-3 grid grid-cols-2 gap-2 border-t border-sky-100 pt-3 text-xs">
                       <div>
-                        <dt className="text-slate-400">Pass Yds</dt>
-                        <dd className="font-mono font-bold text-white">{fmt(p.stats.passingYards)}</dd>
+                        <dt className="text-slate-500">Pass Yds</dt>
+                        <dd className="font-mono font-bold text-navy-950">
+                          {fmt(p.stats.passingYards)}
+                        </dd>
                       </div>
                       <div>
-                        <dt className="text-slate-400">Pass TD</dt>
-                        <dd className="font-mono font-bold text-white">
+                        <dt className="text-slate-500">Pass TD</dt>
+                        <dd className="font-mono font-bold text-navy-950">
                           {fmt(p.stats.passingTouchdowns)}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-slate-400">Rush Yds</dt>
-                        <dd className="font-mono font-bold text-white">{fmt(p.stats.rushingYards)}</dd>
+                        <dt className="text-slate-500">Rush Yds</dt>
+                        <dd className="font-mono font-bold text-navy-950">
+                          {fmt(p.stats.rushingYards)}
+                        </dd>
                       </div>
                       <div>
-                        <dt className="text-slate-400">Rec Yds</dt>
-                        <dd className="font-mono font-bold text-white">
+                        <dt className="text-slate-500">Rec Yds</dt>
+                        <dd className="font-mono font-bold text-navy-950">
                           {fmt(p.stats.receivingYards)}
                         </dd>
                       </div>
@@ -215,19 +221,19 @@ export function PlayerStatsClient({
                     onChange={(e) => setSearch(e.target.value)}
                     placeholder={`Search ${teamData.name} roster...`}
                     aria-label="Search roster"
-                    className="w-full rounded-lg border border-slate-700 bg-navy-950 py-2 pl-9 pr-3 text-sm text-white placeholder-slate-500 focus:border-turf-400 focus:outline-none"
+                    className="w-full rounded-lg border border-sky-200 bg-skylight-50 py-2 pl-9 pr-3 text-sm text-navy-950 placeholder-slate-400 focus:border-navy-700 focus:outline-none"
                   />
                 </div>
 
                 <div className="flex items-center gap-2">
-                  <label htmlFor="player-pos" className="text-xs font-semibold uppercase text-slate-400">
+                  <label htmlFor="player-pos" className="text-xs font-bold uppercase text-slate-500">
                     Position:
                   </label>
                   <select
                     id="player-pos"
                     value={pos}
                     onChange={(e) => setPos(e.target.value)}
-                    className="rounded-lg border border-slate-700 bg-navy-950 px-3 py-2 text-xs font-semibold text-white focus:border-turf-400 focus:outline-none"
+                    className="rounded-lg border border-sky-200 bg-skylight-50 px-3 py-2 text-xs font-semibold text-navy-950 focus:border-navy-700 focus:outline-none"
                   >
                     {positions.map((item) => (
                       <option key={item} value={item}>
@@ -239,48 +245,47 @@ export function PlayerStatsClient({
               </div>
 
               {filtered.length === 0 ? (
-                <div className="editorial-subcard rounded-xl p-4 text-sm text-slate-400">
+                <div className="editorial-subcard rounded-xl p-4 text-sm text-slate-600">
                   No players match your search filter.
                 </div>
               ) : (
                 <>
-                  {/* Mobile Card Layout */}
                   <div className="grid gap-3 md:hidden">
                     {filtered.slice(0, 40).map((player) => (
                       <div key={player.id} className="editorial-subcard rounded-xl p-4">
-                        <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-                          <div className="font-semibold text-white">
-                            <span className="mr-1.5 font-mono text-xs text-turf-400">
+                        <div className="flex items-center justify-between border-b border-sky-200 pb-2">
+                          <div className="font-bold text-navy-950">
+                            <span className="mr-1.5 font-mono text-xs text-crimson-600">
                               #{player.jersey || '--'}
                             </span>
                             {player.name}
                           </div>
-                          <span className="rounded bg-navy-800 px-2 py-0.5 font-mono text-xs text-slate-300">
+                          <span className="rounded bg-white px-2 py-0.5 font-mono text-xs font-semibold text-navy-700 border border-sky-200">
                             {player.position || '—'}
                           </span>
                         </div>
                         <dl className="mt-2.5 grid grid-cols-4 gap-2 text-center text-[11px]">
                           <div>
-                            <dt className="text-slate-400">Pass</dt>
-                            <dd className="font-mono font-semibold text-white">
+                            <dt className="text-slate-500">Pass</dt>
+                            <dd className="font-mono font-bold text-navy-950">
                               {fmt(player.stats.passingYards)}
                             </dd>
                           </div>
                           <div>
-                            <dt className="text-slate-400">Rush</dt>
-                            <dd className="font-mono font-semibold text-white">
+                            <dt className="text-slate-500">Rush</dt>
+                            <dd className="font-mono font-bold text-navy-950">
                               {fmt(player.stats.rushingYards)}
                             </dd>
                           </div>
                           <div>
-                            <dt className="text-slate-400">Rec</dt>
-                            <dd className="font-mono font-semibold text-white">
+                            <dt className="text-slate-500">Rec</dt>
+                            <dd className="font-mono font-bold text-navy-950">
                               {fmt(player.stats.receivingYards)}
                             </dd>
                           </div>
                           <div>
-                            <dt className="text-slate-400">Tkl / Sck</dt>
-                            <dd className="font-mono font-semibold text-white">
+                            <dt className="text-slate-500">Tkl / Sck</dt>
+                            <dd className="font-mono font-bold text-navy-950">
                               {fmt(player.stats.tackles)}/{fmt(player.stats.sacks)}
                             </dd>
                           </div>
@@ -289,11 +294,10 @@ export function PlayerStatsClient({
                     ))}
                   </div>
 
-                  {/* Desktop Table Layout */}
                   <div className="hidden overflow-x-auto md:block">
                     <table className="w-full text-left text-sm">
                       <thead>
-                        <tr className="border-b border-slate-800 text-xs uppercase tracking-wider text-slate-400">
+                        <tr className="border-b border-sky-200 text-xs uppercase tracking-wider text-slate-500">
                           <th className="py-2.5 pr-4">Player</th>
                           <th className="px-2 py-2.5">Pos</th>
                           <th className="px-2 py-2.5 text-right">Pass Yds</th>
@@ -305,16 +309,16 @@ export function PlayerStatsClient({
                           <th className="py-2.5 pl-2 text-right">Sacks</th>
                         </tr>
                       </thead>
-                      <tbody className="divide-y divide-slate-800/70 tabular-nums">
+                      <tbody className="divide-y divide-sky-100 tabular-nums text-slate-700">
                         {filtered.slice(0, 60).map((player) => (
-                          <tr key={player.id} className="hover:bg-navy-900/60">
-                            <td className="py-2.5 pr-4 font-semibold text-white">
-                              <span className="mr-2 font-mono text-xs text-slate-400">
+                          <tr key={player.id} className="hover:bg-skylight-50">
+                            <td className="py-2.5 pr-4 font-semibold text-navy-950">
+                              <span className="mr-2 font-mono text-xs text-crimson-600">
                                 #{player.jersey || '--'}
                               </span>
                               {player.name}
                             </td>
-                            <td className="px-2 py-2.5 font-mono text-xs text-slate-300">
+                            <td className="px-2 py-2.5 font-mono text-xs text-navy-700">
                               {player.position || '—'}
                             </td>
                             <td className="px-2 py-2.5 text-right font-mono">

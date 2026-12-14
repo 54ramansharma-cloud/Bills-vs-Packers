@@ -22,15 +22,24 @@ export function TeamLogo({ team, size = 'md' }: TeamLogoProps) {
         role="img"
         aria-label="Original Buffalo editorial team monogram"
       >
-        <rect x="4" y="4" width="72" height="72" rx="16" fill="#0F1F44" stroke="#3B82F6" strokeWidth="2.5" />
-        <rect x="4" y="54" width="72" height="10" fill="#B91C1C" opacity="0.88" />
+        <rect
+          x="4"
+          y="4"
+          width="72"
+          height="72"
+          rx="16"
+          fill="#1D4ED8"
+          stroke="#BAE6FD"
+          strokeWidth="2.5"
+        />
+        <rect x="4" y="54" width="72" height="12" fill="#DC2626" />
         <text
           x="40"
           y="39"
           textAnchor="middle"
           fill="#FFFFFF"
           fontFamily="Arial, sans-serif"
-          fontWeight="800"
+          fontWeight="900"
           fontSize="22"
           letterSpacing="1.5"
         >
@@ -38,11 +47,11 @@ export function TeamLogo({ team, size = 'md' }: TeamLogoProps) {
         </text>
         <text
           x="40"
-          y="62"
+          y="63"
           textAnchor="middle"
-          fill="#F8FAFC"
+          fill="#FFFFFF"
           fontFamily="Arial, sans-serif"
-          fontWeight="700"
+          fontWeight="800"
           fontSize="8.5"
           letterSpacing="1.4"
         >
@@ -59,15 +68,24 @@ export function TeamLogo({ team, size = 'md' }: TeamLogoProps) {
       role="img"
       aria-label="Original Green Bay editorial team monogram"
     >
-      <rect x="4" y="4" width="72" height="72" rx="16" fill="#123026" stroke="#34D399" strokeWidth="2.5" />
-      <rect x="4" y="54" width="72" height="10" fill="#1D5C46" />
+      <rect
+        x="4"
+        y="4"
+        width="72"
+        height="72"
+        rx="16"
+        fill="#0B2252"
+        stroke="#38BDF8"
+        strokeWidth="2.5"
+      />
+      <rect x="4" y="54" width="72" height="12" fill="#0284C7" />
       <text
         x="40"
         y="39"
         textAnchor="middle"
         fill="#FFFFFF"
         fontFamily="Arial, sans-serif"
-        fontWeight="800"
+        fontWeight="900"
         fontSize="24"
         letterSpacing="1.5"
       >
@@ -75,11 +93,11 @@ export function TeamLogo({ team, size = 'md' }: TeamLogoProps) {
       </text>
       <text
         x="40"
-        y="62"
+        y="63"
         textAnchor="middle"
-        fill="#D1FAE5"
+        fill="#E0F2FE"
         fontFamily="Arial, sans-serif"
-        fontWeight="700"
+        fontWeight="800"
         fontSize="8"
         letterSpacing="1.2"
       >

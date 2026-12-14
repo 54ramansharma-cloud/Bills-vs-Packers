@@ -46,10 +46,10 @@ export default async function BuffaloBillsPage() {
           <div className="editorial-card flex flex-col items-start gap-6 rounded-2xl p-6 sm:flex-row sm:items-center">
             <TeamLogo team="BUF" size="lg" />
             <div>
-              <h2 className="font-display text-2xl font-bold uppercase text-white">
+              <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
                 Buffalo Bills Team Profile
               </h2>
-              <p className="mt-2 max-w-3xl text-sm text-slate-300">
+              <p className="mt-2 max-w-3xl text-sm text-slate-600">
                 Competing in the AFC East at Highmark Stadium in Orchard Park, New York, Buffalo holds a
                 10–5 all-time regular-season series advantage over the Green Bay Packers since 1974.
               </p>

@@ -21,12 +21,12 @@ export default function CookiePolicyPage() {
       />
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8">
+          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-700 sm:p-8">
             <p>
               Bills vs Packers Portal does not set authentication, session, or database-tracking
               cookies of its own.
             </p>
-            <h2 className="font-display text-2xl font-bold uppercase text-white">
+            <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
               Optional Third-Party Services
             </h2>
             <p>

@@ -4,27 +4,27 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        obsidian: '#070D19',
+        skybg: '#F2F8FF',
         navy: {
-          950: '#0A1120',
-          900: '#0F172A',
-          800: '#16223B',
-          700: '#1E2D4D',
+          950: '#071738',
+          900: '#0B2252',
+          800: '#123375',
+          700: '#1D4ED8',
         },
-        turf: {
-          950: '#0B241B',
-          900: '#12382B',
-          700: '#1D5C46',
-          500: '#10B981',
-          400: '#34D399',
+        crimson: {
+          700: '#B91C1C',
+          600: '#DC2626',
+          500: '#EF4444',
+          100: '#FEE2E2',
+          50: '#FEF2F2',
         },
-        bills: {
-          blue: '#1D4ED8',
-          red: '#B91C1C',
-        },
-        packers: {
-          green: '#1B4332',
-          gold: '#EAB308',
+        skylight: {
+          600: '#0284C7',
+          500: '#0EA5E9',
+          400: '#38BDF8',
+          200: '#BAE6FD',
+          100: '#E0F2FE',
+          50: '#F0F9FF',
         },
       },
       fontFamily: {
@@ -33,7 +33,8 @@ module.exports = {
         mono: ['var(--font-jetbrains-mono)', 'monospace'],
       },
       boxShadow: {
-        card: '0 4px 20px -4px rgba(2, 6, 23, 0.55)',
+        card: '0 8px 26px -10px rgba(15, 41, 92, 0.14)',
+        hero: '0 18px 40px -16px rgba(11, 34, 82, 0.25)',
       },
     },
   },

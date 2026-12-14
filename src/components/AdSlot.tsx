@@ -10,7 +10,7 @@ interface AdSlotProps {
 const SLOT_LABELS: Record<AdPlacement, { label: string; sizeClass: string; dimensions: string }> = {
   header: {
     label: 'Header Ad Slot',
-    sizeClass: 'min-h-[76px]',
+    sizeClass: 'min-h-[72px]',
     dimensions: '728×90 / Responsive Leaderboard',
   },
   'in-article': {
@@ -25,7 +25,7 @@ const SLOT_LABELS: Record<AdPlacement, { label: string; sizeClass: string; dimen
   },
   footer: {
     label: 'Footer Ad Slot',
-    sizeClass: 'min-h-[76px]',
+    sizeClass: 'min-h-[72px]',
     dimensions: '728×90 / Responsive Leaderboard',
   },
 };
@@ -40,9 +40,9 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
       className={`mx-auto w-full max-w-7xl ${className}`}
     >
       <div
-        className={`flex flex-col items-center justify-center rounded-xl border border-slate-800/80 bg-navy-900/60 px-4 py-3 text-center ${cfg.sizeClass}`}
+        className={`flex flex-col items-center justify-center rounded-xl border border-dashed border-sky-300 bg-skylight-50 px-4 py-3 text-center ${cfg.sizeClass}`}
       >
-        <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500">
+        <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-skylight-600">
           Advertisement • {cfg.label}
         </span>
         {adsenseClient ? (
@@ -54,7 +54,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
           />
         ) : (
           <p className="mt-1 text-xs text-slate-500">
-            Reserved sponsor space ({cfg.dimensions})
+            Reserved sponsor placement ({cfg.dimensions})
           </p>
         )}
       </div>

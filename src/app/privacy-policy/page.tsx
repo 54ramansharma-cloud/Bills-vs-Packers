@@ -21,12 +21,12 @@ export default function PrivacyPolicyPage() {
       />
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8">
+          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-700 sm:p-8">
             <p>
               Bills vs Packers Portal is engineered with a database-free architecture. We do not run
               persistent user databases, user accounts, or behavioral profiling stores.
             </p>
-            <h2 className="font-display text-2xl font-bold uppercase text-white">
+            <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
               Server-Side API Security
             </h2>
             <p>
@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
               Server API Routes. API credentials are stored in encrypted server environment variables
               and are never transmitted to browsers.
             </p>
-            <h2 className="font-display text-2xl font-bold uppercase text-white">
+            <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
               Analytics &amp; Advertising
             </h2>
             <p>

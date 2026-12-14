@@ -46,10 +46,10 @@ export default async function GreenBayPackersPage() {
           <div className="editorial-card flex flex-col items-start gap-6 rounded-2xl p-6 sm:flex-row sm:items-center">
             <TeamLogo team="GB" size="lg" />
             <div>
-              <h2 className="font-display text-2xl font-bold uppercase text-white">
+              <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
                 Green Bay Packers Team Profile
               </h2>
-              <p className="mt-2 max-w-3xl text-sm text-slate-300">
+              <p className="mt-2 max-w-3xl text-sm text-slate-600">
                 Representing the NFC North at historic Lambeau Field (81,441 capacity), Green Bay
                 defeated Buffalo 30–27 in their December 13, 2026 Sunday Night Football meeting.
               </p>

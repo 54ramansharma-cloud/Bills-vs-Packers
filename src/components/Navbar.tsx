@@ -26,22 +26,22 @@ export function Navbar() {
     href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-800/90 bg-navy-950/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b-2 border-crimson-600 bg-navy-950 text-white shadow-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="flex shrink-0 items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-turf-400"
+          className="flex shrink-0 items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-skylight-400"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-turf-500/40 bg-navy-900 font-display text-sm font-extrabold tracking-wider text-white">
+          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-navy-700 via-skylight-500 to-crimson-600 font-display text-sm font-extrabold tracking-wider text-white ring-1 ring-skylight-200/70">
             B·P
           </span>
           <div className="leading-tight">
-            <span className="block font-display text-lg font-bold uppercase tracking-wider text-white sm:text-xl">
-              Bills <span className="text-turf-400">vs</span> Packers
+            <span className="block font-display text-lg font-extrabold uppercase tracking-wider text-white sm:text-xl">
+              Bills <span className="text-skylight-400">vs</span> Packers
             </span>
-            <span className="hidden text-[10px] font-medium uppercase tracking-[0.18em] text-slate-400 sm:block">
-              NFL Editorial &amp; Match Desk
+            <span className="hidden text-[10px] font-semibold uppercase tracking-[0.18em] text-skylight-200 sm:block">
+              NFL Match &amp; News Portal
             </span>
           </div>
         </Link>
@@ -55,8 +55,8 @@ export function Navbar() {
                 href={item.href}
                 className={`rounded-md px-2.5 py-1.5 text-xs font-semibold uppercase tracking-wide transition-colors ${
                   active
-                    ? 'bg-turf-900 text-emerald-200 ring-1 ring-turf-500/40'
-                    : 'text-slate-300 hover:bg-navy-800 hover:text-white'
+                    ? 'bg-crimson-600 text-white shadow-sm'
+                    : 'text-sky-100 hover:bg-navy-800 hover:text-white'
                 }`}
               >
                 {item.label}
@@ -68,9 +68,9 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <Link
             href="/live-score"
-            className="hidden items-center gap-1.5 rounded-lg border border-turf-500/40 bg-turf-950 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-emerald-200 transition-colors hover:bg-turf-900 sm:inline-flex"
+            className="hidden items-center gap-1.5 rounded-lg border border-skylight-400/50 bg-navy-800 px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-sky-100 transition-colors hover:bg-crimson-600 hover:border-crimson-500 sm:inline-flex"
           >
-            <Radio className="h-3.5 w-3.5 text-turf-400" />
+            <Radio className="h-3.5 w-3.5 text-crimson-500" />
             Live Center
           </Link>
 
@@ -79,7 +79,7 @@ export function Navbar() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={open}
-            className="inline-flex items-center justify-center rounded-lg border border-slate-700 bg-navy-900 p-2 text-slate-200 transition-colors hover:bg-navy-800 xl:hidden"
+            className="inline-flex items-center justify-center rounded-lg border border-navy-700 bg-navy-900 p-2 text-sky-100 transition-colors hover:bg-navy-800 xl:hidden"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -88,7 +88,7 @@ export function Navbar() {
 
       {open && (
         <nav
-          className="border-t border-slate-800 bg-navy-900 px-4 py-3 xl:hidden"
+          className="border-t border-navy-800 bg-navy-900 px-4 py-3 xl:hidden"
           aria-label="Mobile navigation"
         >
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-5">
@@ -101,8 +101,8 @@ export function Navbar() {
                   onClick={() => setOpen(false)}
                   className={`rounded-lg px-3 py-2.5 text-center text-xs font-semibold uppercase tracking-wide transition-colors ${
                     active
-                      ? 'bg-turf-900 text-emerald-200 ring-1 ring-turf-500/40'
-                      : 'bg-navy-950 text-slate-300 hover:bg-navy-800 hover:text-white'
+                      ? 'bg-crimson-600 text-white'
+                      : 'bg-navy-950/70 text-sky-100 hover:bg-navy-800 hover:text-white'
                   }`}
                 >
                   {item.label}

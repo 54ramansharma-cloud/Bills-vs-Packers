@@ -1,8 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#0A1120"/>
-  <rect x="4" y="4" width="56" height="56" rx="12" fill="#111B31" stroke="#34D399" stroke-width="2.5"/>
-  <rect x="10" y="16" width="20" height="32" rx="6" fill="#0F1F44"/>
-  <rect x="34" y="16" width="20" height="32" rx="6" fill="#123026"/>
-  <text x="20" y="37" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="14">B</text>
-  <text x="44" y="37" text-anchor="middle" fill="#6EE7B7" font-family="Arial,sans-serif" font-weight="800" font-size="14">G</text>
+  <defs>
+    <linearGradient id="shieldGradPub" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0B1F4B"/>
+  <path d="M10 14L32 7L54 14V34C54 46 43 54 32 58C21 54 10 46 10 34V14Z" fill="url(#shieldGradPub)" stroke="#BAE6FD" stroke-width="2.5"/>
+  <path d="M14 28H50V35H14V28Z" fill="#0B1F4B" fill-opacity="0.72"/>
+  <text x="32" y="34" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="900" font-size="16" letter-spacing="1.5">B·P</text>
+  <circle cx="32" cy="18" r="3" fill="#FFFFFF"/>
 </svg>

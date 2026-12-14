@@ -20,12 +20,12 @@ export default function TermsPage() {
       />
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8">
+          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-700 sm:p-8">
             <p>
               All match scores, schedules, stadium weather, and editorial articles on this website
               are provided for informational and journalistic reference.
             </p>
-            <h2 className="font-display text-2xl font-bold uppercase text-white">
+            <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
               API Availability &amp; Accuracy
             </h2>
             <p>
@@ -33,7 +33,7 @@ export default function TermsPage() {
               and rate-limit protections are enforced to preserve stability; however, uninterrupted
               real-time uptime cannot be guaranteed during upstream provider outages.
             </p>
-            <h2 className="font-display text-2xl font-bold uppercase text-white">
+            <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
               Permitted Use
             </h2>
             <p>

@@ -44,22 +44,22 @@ export function NewsGridClient({
   const paginated = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE);
 
   return (
-    <section className="border-t border-slate-800/80 py-10">
+    <section className="border-t border-sky-200/80 py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-turf-400">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-crimson-600">
               <Newspaper className="h-4 w-4" />
               Original Sports Reporting
             </div>
-            <h2 className="mt-1 font-display text-2xl font-extrabold uppercase text-white sm:text-3xl">
+            <h2 className="mt-1 font-display text-2xl font-extrabold uppercase text-navy-950 sm:text-3xl">
               {title}
             </h2>
           </div>
 
           <Link
             href="/nfl-news"
-            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-300 hover:text-emerald-200"
+            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-navy-700 hover:text-crimson-600"
           >
             All NFL News <ArrowRight className="h-4 w-4" />
           </Link>
@@ -78,7 +78,7 @@ export function NewsGridClient({
                 }}
                 placeholder="Search Bills vs Packers articles..."
                 aria-label="Search NFL news"
-                className="w-full rounded-xl border border-slate-700 bg-navy-900 py-2.5 pl-9 pr-4 text-sm text-white placeholder-slate-500 focus:border-turf-400 focus:outline-none"
+                className="w-full rounded-xl border border-sky-200 bg-white py-2.5 pl-9 pr-4 text-sm text-navy-950 placeholder-slate-400 shadow-sm focus:border-navy-700 focus:outline-none"
               />
             </div>
 
@@ -93,8 +93,8 @@ export function NewsGridClient({
                   }}
                   className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                     selectedCategory === cat
-                      ? 'border-turf-500 bg-turf-900 text-emerald-200'
-                      : 'border-slate-700 bg-navy-900 text-slate-300 hover:border-slate-500 hover:text-white'
+                      ? 'border-crimson-600 bg-crimson-600 text-white'
+                      : 'border-sky-200 bg-white text-slate-700 hover:border-navy-700 hover:text-navy-950'
                   }`}
                 >
                   {cat}
@@ -108,7 +108,7 @@ export function NewsGridClient({
           {paginated.map((article) => (
             <article
               key={article.slug}
-              className="editorial-card group flex flex-col overflow-hidden rounded-2xl transition-colors hover:border-slate-600/80"
+              className="editorial-card group flex flex-col overflow-hidden rounded-2xl transition-colors hover:border-skylight-400"
             >
               <Link
                 href={`/nfl-news/${article.slug}`}
@@ -124,24 +124,24 @@ export function NewsGridClient({
                 />
               </Link>
               <div className="flex flex-1 flex-col p-5">
-                <div className="flex items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-wider">
-                  <span className="text-turf-400">{article.category}</span>
-                  <span className="inline-flex items-center gap-1 text-slate-400">
-                    <ShieldCheck className="h-3.5 w-3.5 text-turf-400" />
+                <div className="flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-wider">
+                  <span className="text-crimson-600">{article.category}</span>
+                  <span className="inline-flex items-center gap-1 text-skylight-600">
+                    <ShieldCheck className="h-3.5 w-3.5" />
                     Verified
                   </span>
                 </div>
-                <h3 className="mt-2 font-display text-xl font-bold leading-snug text-white group-hover:text-emerald-200">
+                <h3 className="mt-2 font-display text-xl font-bold leading-snug text-navy-950 group-hover:text-navy-700">
                   <Link href={`/nfl-news/${article.slug}`}>{article.title}</Link>
                 </h3>
-                <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-300 sm:text-sm">
+                <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
                   {article.excerpt}
                 </p>
-                <div className="mt-4 flex items-center justify-between border-t border-slate-800 pt-3 text-xs text-slate-400">
+                <div className="mt-4 flex items-center justify-between border-t border-sky-100 pt-3 text-xs text-slate-500">
                   <span>{new Date(article.publishedAt).toLocaleDateString()}</span>
                   <Link
                     href={`/nfl-news/${article.slug}`}
-                    className="inline-flex items-center gap-1 font-semibold text-white hover:text-emerald-300"
+                    className="inline-flex items-center gap-1 font-bold text-navy-700 hover:text-crimson-600"
                   >
                     Read Article <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
@@ -160,8 +160,8 @@ export function NewsGridClient({
                 onClick={() => setPage(pNum)}
                 className={`rounded-lg px-3.5 py-1.5 text-xs font-bold ${
                   pNum === safePage
-                    ? 'bg-turf-700 text-white'
-                    : 'border border-slate-700 bg-navy-900 text-slate-300 hover:text-white'
+                    ? 'bg-crimson-600 text-white'
+                    : 'border border-sky-200 bg-white text-navy-900 hover:border-navy-700'
                 }`}
               >
                 {pNum}

@@ -21,13 +21,13 @@ export default function AboutUsPage() {
       />
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8">
+          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-700 sm:p-8">
             <p>
               <strong>Bills vs Packers Portal</strong> is an independent sports publication dedicated
               to Buffalo Bills vs Green Bay Packers matchups, live scores, verified NFL player
               statistics, team comparisons, Lambeau Field weather, and schedule guides.
             </p>
-            <h2 className="font-display text-2xl font-bold uppercase text-white">
+            <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
               Database-Free Real-Time Architecture
             </h2>
             <p>
@@ -36,7 +36,7 @@ export default function AboutUsPage() {
               demand from licensed NFL API routes using secure server-side environment variables and
               short-lived temporary caching.
             </p>
-            <h2 className="font-display text-2xl font-bold uppercase text-white">
+            <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
               Verification Commitment
             </h2>
             <p>

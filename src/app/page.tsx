@@ -78,7 +78,7 @@ export default async function HomePage() {
       <div className="mx-auto -mt-4 mb-10 max-w-7xl px-4 text-center sm:px-6 lg:px-8">
         <Link
           href="/match-results"
-          className="inline-block rounded-lg border border-slate-700 bg-navy-900 px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:border-turf-400"
+          className="inline-block rounded-lg bg-navy-700 px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-crimson-600"
         >
           View All {HISTORICAL_MATCHES.length} Historical Match Results
         </Link>

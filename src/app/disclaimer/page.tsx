@@ -21,8 +21,8 @@ export default function DisclaimerPage() {
       />
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-300 sm:p-8">
-            <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-4 text-amber-100">
+          <div className="editorial-card space-y-5 rounded-2xl p-6 text-sm leading-relaxed text-slate-700 sm:p-8">
+            <div className="rounded-xl border border-crimson-500/30 bg-crimson-50 p-4 text-navy-950">
               <strong>Independent Publication Notice:</strong> Bills vs Packers Portal is
               independently operated and is not affiliated with, sponsored by, endorsed by, or
               officially connected to the National Football League (NFL), the Buffalo Bills, or the

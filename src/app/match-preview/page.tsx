@@ -41,10 +41,10 @@ export default async function MatchPreviewPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="editorial-card grid gap-6 rounded-2xl p-6 lg:grid-cols-2 lg:p-8">
             <div>
-              <h2 className="font-display text-2xl font-bold uppercase text-white">
+              <h2 className="font-display text-2xl font-bold uppercase text-navy-950">
                 Matchup Storylines: Josh Allen vs Jordan Love
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-slate-300">
+              <p className="mt-3 text-sm leading-relaxed text-slate-600">
                 Whenever the Buffalo Bills and Green Bay Packers meet across conferences, the spotlight
                 centers on quarterback playmaking—Josh Allen&apos;s dual-threat aggression alongside
                 James Cook and Dalton Kincaid versus Jordan Love&apos;s play-action timing at Lambeau
@@ -53,26 +53,26 @@ export default async function MatchPreviewPage() {
               <div className="mt-4 flex flex-wrap gap-3">
                 <Link
                   href="/player-statistics"
-                  className="rounded-lg bg-turf-700 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-turf-500 hover:text-navy-950"
+                  className="rounded-lg bg-crimson-600 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-crimson-700"
                 >
                   Inspect Player Stats
                 </Link>
                 <Link
                   href="/match-results"
-                  className="rounded-lg border border-slate-700 bg-navy-900 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:border-slate-500"
+                  className="rounded-lg bg-navy-700 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-navy-900"
                 >
                   All-Time Series (10–5 BUF)
                 </Link>
               </div>
             </div>
-            <div className="rounded-xl border border-slate-800 bg-navy-950/80 p-5 text-sm text-slate-300">
-              <h3 className="font-display text-lg font-bold uppercase text-emerald-300">
+            <div className="editorial-subcard rounded-xl p-5 text-sm text-slate-700">
+              <h3 className="font-display text-lg font-bold uppercase text-navy-950">
                 Latest Verified Meeting Context
               </h3>
               <p className="mt-2 leading-relaxed">
                 {matchCenter.latestVerifiedHistorical.notes}
               </p>
-              <p className="mt-3 text-xs text-slate-400">
+              <p className="mt-3 text-xs font-medium text-slate-500">
                 Date: {matchCenter.latestVerifiedHistorical.matchDate} •{' '}
                 {matchCenter.latestVerifiedHistorical.stadium}
               </p>
