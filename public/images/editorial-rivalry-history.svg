@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0A1120"/>
+  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#111B31" stroke="#233252" stroke-width="2"/>
+  <path d="M120 420 L310 345 L500 375 L690 250 L880 295 L1080 185" stroke="#3B82F6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M120 460 L310 405 L500 325 L690 355 L880 245 L1080 275" stroke="#34D399" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 10"/>
+  <text x="120" y="150" fill="#34D399" font-family="Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="4">ALL-TIME SERIES ARCHIVE • 1974–2026</text>
+  <text x="120" y="212" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="50">15 REGULAR SEASON MEETINGS</text>
+  <text x="120" y="262" fill="#94A3B8" font-family="Arial,sans-serif" font-weight="600" font-size="23">BUFFALO LEADS HEAD-TO-HEAD SERIES 10–5</text>
+  <rect x="120" y="485" width="210" height="44" rx="10" fill="#0F1F44" stroke="#3B82F6" stroke-width="2"/>
+  <text x="225" y="513" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="18">BUF: 10 WINS</text>
+  <rect x="350" y="485" width="210" height="44" rx="10" fill="#123026" stroke="#34D399" stroke-width="2"/>
+  <text x="455" y="513" text-anchor="middle" fill="#D1FAE5" font-family="Arial,sans-serif" font-weight="800" font-size="18">GB: 5 WINS</text>
+</svg>
