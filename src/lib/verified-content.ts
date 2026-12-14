@@ -423,6 +423,41 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'tucker-kraft-packers-tight-end-bills-matchup-update',
+    title: 'Tucker Kraft Update: Green Bay Packers Tight End Role & Week 14 Bills Matchup Notes',
+    seoTitle: 'Tucker Kraft Update & Stats | Green Bay Packers vs Buffalo Bills',
+    metaDescription:
+      'Verified update on Green Bay Packers tight end Tucker Kraft (#85), his 2026 contract milestone, and Week 14 injury context from Bills vs Packers at Lambeau Field.',
+    category: 'Green Bay Packers',
+    excerpt:
+      'Verified 2026 context on Packers tight end Tucker Kraft following his Week 14 Sunday Night Football appearance against Buffalo at Lambeau Field.',
+    contentMarkdown: `## Tucker Kraft’s 2026 Role in Green Bay
+
+Green Bay Packers tight end **Tucker Kraft** (#85) entered the 2026 NFL season as a centerpiece of Green Bay’s passing and blocking packages after signing a four-year contract extension in September 2026.
+
+## Week 14 Bills vs Packers Context
+
+During the December 13, 2026 *Sunday Night Football* matchup between the **Buffalo Bills** and **Green Bay Packers** at Lambeau Field, Kraft exited the game with a knee injury following a tackle and was evaluated post-game by head coach Matt LaFleur, who noted it was not expected to be a multi-year setback while his remaining regular-season availability stayed under monitoring.
+
+## Related NFL Roster & Matchup Tracking
+
+- Track official Green Bay Packers and Buffalo Bills active rosters and API-verified receiving totals on our [Player Statistics](/player-statistics) page.
+- Explore broader weekly league matchups—including *Giants vs Seahawks*, *Chargers vs Raiders*, *Colts vs Eagles*, *Broncos vs Jets*, *Falcons vs Browns*, *Titans vs Lions* (featuring former Ravens/Jets safety Chuck Clark), *Texans vs Commanders*, *Buccaneers vs Ravens*, and *Saints vs Panthers*—via our [NFL Schedule](/nfl-schedule) hub.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-14T11:30:00Z',
+    updatedAt: '2026-12-14T11:30:00Z',
+    imageUrl: '/images/editorial-lambeau-clash.svg',
+    imageAlt: 'Green Bay Packers tight end Tucker Kraft and Bills vs Packers Week 14 report graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'NBC Sports & Official Packers Game Reports',
+    sourceUrl: 'https://www.nbcsports.com/',
+    relatedSlugs: [
+      'bills-vs-packers-december-13-2026-lambeau-recap',
+      'josh-allen-vs-jordan-love-quarterback-matchup-profile',
+      'lambeau-field-stadium-weather-gameday-guide',
+    ],
+  },
+  {
     slug: 'bills-vs-packers-december-13-2026-lambeau-recap',
     title: 'Packers 30, Bills 27: Verified Recap of the December 13, 2026 Lambeau Field Clash',
     seoTitle: 'Bills vs Packers Recap (Dec 13, 2026): Packers 30, Bills 27 | Lambeau Field',

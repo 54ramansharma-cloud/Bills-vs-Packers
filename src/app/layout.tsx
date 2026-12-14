@@ -41,7 +41,22 @@ export const metadata: Metadata = {
     template: '%s | Bills vs Packers',
   },
   description:
-    'Independent Buffalo Bills vs Green Bay Packers NFL portal featuring live match scores, Josh Allen and Jordan Love stats, schedules, Lambeau Field weather, and verified news.',
+    'Independent Buffalo Bills vs Green Bay Packers NFL portal featuring live match scores, Josh Allen, Jordan Love, and Tucker Kraft stats, NFL schedules, Lambeau Field weather, and verified news.',
+  keywords: [
+    'bills vs packers',
+    'buffalo bills vs green bay packers',
+    'packers vs bills',
+    'bills',
+    'green bay packers',
+    'buffalo bills',
+    'josh allen stats',
+    'jordan love stats',
+    'tucker kraft',
+    'james cook',
+    'dalton kincaid',
+    'lambeau field',
+    'nfl schedule',
+  ],
   icons: {
     icon: [
       { url: '/icon.svg', type: 'image/svg+xml' },

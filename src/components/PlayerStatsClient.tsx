@@ -63,7 +63,7 @@ export function PlayerStatsClient({
   const spotlights: PlayerProfile[] = useMemo(() => {
     if (!playersData.teams) return [];
     const all = [...playersData.teams.BUF.players, ...playersData.teams.GB.players];
-    return ['Josh Allen', 'Jordan Love', 'James Cook', 'Dalton Kincaid']
+    return ['Josh Allen', 'Jordan Love', 'James Cook', 'Dalton Kincaid', 'Tucker Kraft']
       .map((name) => all.find((p) => p.name.toLowerCase() === name.toLowerCase()))
       .filter((p): p is PlayerProfile => Boolean(p));
   }, [playersData]);
@@ -145,12 +145,13 @@ export function PlayerStatsClient({
               </div>
             </div>
 
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {[
                 { name: 'Josh Allen', team: 'Buffalo Bills', role: 'QB • #17' },
                 { name: 'Jordan Love', team: 'Green Bay Packers', role: 'QB • #10' },
                 { name: 'James Cook', team: 'Buffalo Bills', role: 'RB • #4' },
                 { name: 'Dalton Kincaid', team: 'Buffalo Bills', role: 'TE • #86' },
+                { name: 'Tucker Kraft', team: 'Green Bay Packers', role: 'TE • #85' },
               ].map((p) => (
                 <div key={p.name} className="editorial-subcard rounded-xl p-4">
                   <div className="text-xs font-bold uppercase tracking-wider text-skylight-600">

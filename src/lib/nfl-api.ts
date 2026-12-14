@@ -355,6 +355,7 @@ const SPOTLIGHT = new Set([
   'jordan love',
   'james cook',
   'dalton kincaid',
+  'tucker kraft',
   'josh jacobs',
   'khalil shakir',
   'christian watson',

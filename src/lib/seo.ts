@@ -17,6 +17,7 @@ export function buildPageMetadata({
   title,
   description,
   path,
+  keywords,
   type = 'website',
   imagePath = '/images/editorial-lambeau-clash.svg',
   publishedTime,
@@ -26,6 +27,7 @@ export function buildPageMetadata({
   title: string;
   description: string;
   path: string;
+  keywords?: string[];
   type?: 'website' | 'article';
   imagePath?: string;
   publishedTime?: string;
@@ -40,6 +42,7 @@ export function buildPageMetadata({
   return {
     title,
     description,
+    ...(keywords && keywords.length ? { keywords } : {}),
     alternates: {
       canonical: canonicalUrl,
     },

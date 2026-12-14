@@ -8,9 +8,23 @@ import { BroadcastSection } from '@/components/BroadcastSection';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'NFL Schedule | Buffalo Bills & Green Bay Packers Matchups',
+  title: 'NFL Schedule | Bills vs Packers & Weekly NFL Matchups',
   description:
-    'Dynamic NFL schedule featuring Buffalo Bills and Green Bay Packers games, kickoff times, stadiums, game status, and final scores.',
+    'Dynamic NFL schedule featuring Buffalo Bills and Green Bay Packers games alongside weekly NFL matchups like Giants vs Seahawks, Chargers vs Raiders, Colts vs Eagles, Broncos vs Jets, Falcons vs Browns, Titans vs Lions, Texans vs Commanders, Buccaneers vs Ravens, and Saints vs Panthers.',
+  keywords: [
+    'nfl schedule',
+    'bills vs packers',
+    'bills',
+    'giants vs seahawks',
+    'chargers vs raiders',
+    'colts vs eagles',
+    'broncos vs jets',
+    'falcons vs browns',
+    'titans vs lions',
+    'texans vs commanders',
+    'buccaneers vs ravens',
+    'saints vs panthers',
+  ],
   path: '/nfl-schedule',
 });
 
