@@ -9,6 +9,7 @@ import { articleJsonLd, breadcrumbJsonLd, buildPageMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { AdSlot } from '@/components/AdSlot';
+import { NativeAdBlock } from '@/components/NativeAdBlock';
 
 export function generateStaticParams() {
   return ARTICLES.map((a) => ({ slug: a.slug }));
@@ -274,6 +275,8 @@ export default async function ArticleDetailPage({
             </div>
           </aside>
         </div>
+
+        <NativeAdBlock />
 
         {related.length > 0 && (
           <section className="mt-14 border-t border-sky-200 pt-10">

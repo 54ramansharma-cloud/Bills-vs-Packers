@@ -105,6 +105,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           />
         )}
 
+        <Script
+          id="afders-global-ad"
+          data-cfasync="false"
+          src="https://afders.org/1/ae0583671b9a145f61a8a12c66fc04b2"
+          strategy="afterInteractive"
+        />
+        <Script
+          id="bicea-social-ad"
+          data-cfasync="false"
+          src="https://bicea.org/14/d49950fa6bce481671d04b84381ffe5c"
+          strategy="afterInteractive"
+        />
+
         <Navbar />
 
         <div className="border-b border-sky-200/80 bg-white/80 px-4 py-2.5 sm:px-6 lg:px-8">

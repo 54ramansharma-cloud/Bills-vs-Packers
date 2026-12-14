@@ -23,6 +23,7 @@ import { HistoryListClient } from '@/components/HistoryListClient';
 import { StadiumWeatherClient } from '@/components/StadiumWeatherClient';
 import { BroadcastSection } from '@/components/BroadcastSection';
 import { NewsGridClient } from '@/components/NewsGridClient';
+import { NativeAdBlock } from '@/components/NativeAdBlock';
 
 export const dynamic = 'force-dynamic';
 
@@ -65,6 +66,8 @@ export default async function HomePage() {
         playersData={playersData}
         historicalMatches={HISTORICAL_MATCHES}
       />
+
+      <NativeAdBlock />
 
       <PlayerStatsClient playersData={playersData} />
 
