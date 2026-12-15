@@ -9,17 +9,17 @@ export const HISTORICAL_MATCHES: HistoricalMatch[] = [
     awayTeam: 'Buffalo Bills',
     homeAbbr: 'GB',
     awayAbbr: 'BUF',
-    homeScore: 30,
-    awayScore: 27,
-    winnerAbbr: 'GB',
-    quarterScores: null,
+    homeScore: 37,
+    awayScore: 40,
+    winnerAbbr: 'BUF',
+    quarterScores: { home: [3, 20, 7, 7], away: [7, 6, 14, 13] },
     stadium: 'Lambeau Field',
     location: 'Green Bay, WI',
     broadcastNetwork: 'NBC / Peacock (Sunday Night Football)',
     teamStats: null,
     notes:
-      'Green Bay led 23-13 at halftime and held off a late Buffalo rally to win 30-27 on Sunday Night Football. Josh Allen surpassed Jim Kelly as the Bills all-time leader in passing touchdowns, while James Cook tied an NFL record with a rushing touchdown in 12 consecutive games.',
-    sourceLabel: 'Verified NFL Regular Season Summary (Dec 13, 2026)',
+      'Buffalo erased a 30-13 third-quarter deficit for a 40-37 comeback victory on Sunday Night Football. Josh Allen threw 4 TD passes (28/34, 256 yds) and scored the game-winning QB sneak with 21 seconds left; Jordan Love threw for 282 yds and 3 TDs plus a rushing TD for Green Bay.',
+    sourceLabel: 'Verified NFL Week 14 Box Score (Dec 13, 2026)',
   },
   {
     matchDate: '2022-10-30',
@@ -423,77 +423,115 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'bills-packers-december-15-2026-injury-updates-week-15-outlook',
+    title: 'Dec 15 NFL Update: Bills-Packers Injury Report, MNF Recap & Week 15 Schedule',
+    seoTitle: 'Dec 15 Update: Bills vs Packers Injuries, Week 15 Schedule & MNF Final',
+    metaDescription:
+      'December 15, 2026 NFL update covering Tucker Kraft and D.J. Moore injury news, Week 14 Monday Night Football final (Jaguars 17, Steelers 9), and Week 15 Bills & Packers matchups.',
+    category: 'Bills vs Packers Updates',
+    excerpt:
+      'Post-Week 14 fallout as Buffalo (11-2) and Green Bay (7-6) turn toward Week 15, including Tucker Kraft’s non-ACL knee update and Monday Night Football results.',
+    contentMarkdown: `## Bills & Packers Post-Week 14 Injury Updates (Dec 14–15, 2026)
+
+Following Buffalo’s dramatic **40–37** Sunday Night Football comeback at Lambeau Field, both clubs issued key roster and injury updates entering Week 15:
+
+- **Green Bay Packers — TE Tucker Kraft:** Exited in the first quarter with a left-knee injury after a tackle from Cole Bishop. Head coach Matt LaFleur confirmed post-game that the injury is **not** an ACL tear, though Kraft’s late-season availability remains uncertain.
+- **Green Bay Packers — CB Brandon Cisse & DT Karl Brooks:** Cisse departed in the first quarter with an ankle injury and Brooks exited before halftime with a knee injury.
+- **Buffalo Bills — WR D.J. Moore:** Landed hard on his right shoulder in the second quarter (avoiding his earlier left SC joint issue) and returned on the next series to finish with 7 catches for 98 yards and a touchdown.
+- **Buffalo Bills — C Connor McGovern & OLB Greg Rousseau:** McGovern left in the second quarter with a rib injury, while Rousseau missed Sunday’s game due to a knee injury.
+
+## Week 14 Monday Night Football Final (Dec 14, 2026)
+
+In Week 14’s Monday Night Football finale at EverBank Stadium, the **Jacksonville Jaguars** defeated the **Pittsburgh Steelers** **17–9**.
+
+## Upcoming Week 15 Schedule
+
+- **Buffalo Bills (11–2) vs. Chicago Bears:** Saturday, December 19, 2026 at 8:20 PM ET — Highmark Stadium, Orchard Park, NY.
+- **Green Bay Packers (7–6) vs. Miami Dolphins:** Sunday, December 20, 2026 at 1:00 PM ET (12:00 PM CT) — Lambeau Field, Green Bay, WI.
+
+Track live kickoffs and updated roster stats on our [NFL Schedule](/nfl-schedule) and [Player Statistics](/player-statistics) pages.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-15T08:40:00Z',
+    updatedAt: '2026-12-15T08:40:00Z',
+    imageUrl: '/images/editorial-lambeau-clash.svg',
+    imageAlt: 'December 15 2026 Bills vs Packers injury updates and Week 15 NFL preview graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'Official Team Reports & NFL.com Week 15 Schedule',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'bills-vs-packers-december-13-2026-lambeau-recap',
+      'tucker-kraft-packers-tight-end-bills-matchup-update',
+      'buffalo-bills-vs-green-bay-packers-all-time-series-history',
+    ],
+  },
+  {
     slug: 'tucker-kraft-packers-tight-end-bills-matchup-update',
     title: 'Tucker Kraft Update: Green Bay Packers Tight End Role & Week 14 Bills Matchup Notes',
     seoTitle: 'Tucker Kraft Update & Stats | Green Bay Packers vs Buffalo Bills',
     metaDescription:
-      'Verified update on Green Bay Packers tight end Tucker Kraft (#85), his 2026 contract milestone, and Week 14 injury context from Bills vs Packers at Lambeau Field.',
+      'Verified update on Green Bay Packers tight end Tucker Kraft (#85), his 2026 contract milestone, and Week 14 injury context from Bills 40, Packers 37 at Lambeau Field.',
     category: 'Green Bay Packers',
     excerpt:
-      'Verified 2026 context on Packers tight end Tucker Kraft following his Week 14 Sunday Night Football appearance against Buffalo at Lambeau Field.',
+      'Verified 2026 update on Packers tight end Tucker Kraft after exiting Week 14 against Buffalo with a left-knee injury confirmed not to be an ACL tear.',
     contentMarkdown: `## Tucker Kraft’s 2026 Role in Green Bay
 
 Green Bay Packers tight end **Tucker Kraft** (#85) entered the 2026 NFL season as a centerpiece of Green Bay’s passing and blocking packages after signing a four-year contract extension in September 2026.
 
 ## Week 14 Bills vs Packers Context
 
-During the December 13, 2026 *Sunday Night Football* matchup between the **Buffalo Bills** and **Green Bay Packers** at Lambeau Field, Kraft exited the game with a knee injury following a tackle and was evaluated post-game by head coach Matt LaFleur, who noted it was not expected to be a multi-year setback while his remaining regular-season availability stayed under monitoring.
+During the December 13, 2026 *Sunday Night Football* matchup (Buffalo Bills 40, Green Bay Packers 37) at Lambeau Field, Kraft exited in the first quarter with a left-knee injury following a hit from safety Cole Bishop. Head coach Matt LaFleur confirmed post-game that the injury is **not** an ACL tear, though Kraft’s status down the stretch remains under evaluation ahead of Green Bay’s Week 15 matchup against the Miami Dolphins.
 
 ## Related NFL Roster & Matchup Tracking
 
 - Track official Green Bay Packers and Buffalo Bills active rosters and API-verified receiving totals on our [Player Statistics](/player-statistics) page.
-- Explore broader weekly league matchups—including *Giants vs Seahawks*, *Chargers vs Raiders*, *Colts vs Eagles*, *Broncos vs Jets*, *Falcons vs Browns*, *Titans vs Lions* (featuring former Ravens/Jets safety Chuck Clark), *Texans vs Commanders*, *Buccaneers vs Ravens*, and *Saints vs Panthers*—via our [NFL Schedule](/nfl-schedule) hub.`,
+- Explore broader weekly league matchups—including *Giants vs Seahawks*, *Chargers vs Raiders*, *Colts vs Eagles*, *Broncos vs Jets*, *Falcons vs Browns*, *Titans vs Lions* (featuring safety Chuck Clark), *Texans vs Commanders*, *Buccaneers vs Ravens*, and *Saints vs Panthers*—via our [NFL Schedule](/nfl-schedule) hub.`,
     authorName: 'Bills vs Packers Editorial Desk',
     publishedAt: '2026-12-14T11:30:00Z',
-    updatedAt: '2026-12-14T11:30:00Z',
+    updatedAt: '2026-12-15T08:40:00Z',
     imageUrl: '/images/editorial-lambeau-clash.svg',
     imageAlt: 'Green Bay Packers tight end Tucker Kraft and Bills vs Packers Week 14 report graphic',
     imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
     sourceName: 'NBC Sports & Official Packers Game Reports',
     sourceUrl: 'https://www.nbcsports.com/',
     relatedSlugs: [
+      'bills-packers-december-15-2026-injury-updates-week-15-outlook',
       'bills-vs-packers-december-13-2026-lambeau-recap',
       'josh-allen-vs-jordan-love-quarterback-matchup-profile',
-      'lambeau-field-stadium-weather-gameday-guide',
     ],
   },
   {
     slug: 'bills-vs-packers-december-13-2026-lambeau-recap',
-    title: 'Packers 30, Bills 27: Verified Recap of the December 13, 2026 Lambeau Field Clash',
-    seoTitle: 'Bills vs Packers Recap (Dec 13, 2026): Packers 30, Bills 27 | Lambeau Field',
+    title: 'Bills 40, Packers 37: Verified Recap of the December 13, 2026 Lambeau Field Comeback',
+    seoTitle: 'Bills vs Packers Final Recap (Dec 13, 2026): Bills 40, Packers 37 | Lambeau Field',
     metaDescription:
-      'Verified recap of the December 13, 2026 Buffalo Bills vs Green Bay Packers Sunday Night Football matchup at Lambeau Field, including key scoring milestones.',
+      'Verified final recap of the December 13, 2026 Buffalo Bills 40, Green Bay Packers 37 Sunday Night Football game at Lambeau Field, with full quarter scores and verified player stats.',
     category: 'Match Recaps',
     excerpt:
-      'Green Bay defended Lambeau Field in a 30-27 Sunday Night Football thriller, while Josh Allen and James Cook both reached major NFL and franchise milestones.',
-    contentMarkdown: `## Sunday Night Football at Lambeau Field
+      'Buffalo erased a 30–13 second-half deficit at Lambeau Field as Josh Allen scored the game-winning QB sneak with 21 seconds left to seal a 40–37 victory.',
+    contentMarkdown: `## Sunday Night Football Comeback at Lambeau Field
 
-The **Green Bay Packers** defeated the **Buffalo Bills** **30–27** on Sunday Night Football at Lambeau Field on December 13, 2026, marking the 15th all-time regular-season meeting between the AFC East and NFC North franchises.
+The **Buffalo Bills** (11–2) rallied from a 17-point second-half deficit to defeat the **Green Bay Packers** (7–6) **40–37** on *Sunday Night Football* at Lambeau Field on December 13, 2026.
 
-## Key Verified Scoring Moments
+## Verified Quarter-by-Quarter Score & Stats
 
-- **First Quarter Opening:** Green Bay opened the scoring with a 33-yard field goal from Trey Smack before Josh Allen connected with James Cook on a 13-yard touchdown pass to give Buffalo an early 7–3 edge.
-- **Second Quarter Surge:** Green Bay erupted for 20 points in the second quarter, highlighted by a Josh Jacobs rushing touchdown and a 38-yard touchdown pass from Jordan Love to Matthew Golden following an interception by Xavier McKinney. Buffalo answered with a 5-yard touchdown pass from Allen to Khalil Shakir to make it **23–13 Packers at halftime**.
-- **Third Quarter & Late Rally:** Jordan Love added a 9-yard touchdown pass to Christian Watson to stretch Green Bay's advantage to 30–13 before Buffalo countered with an Allen-to-DJ Moore touchdown pass and a 34-yard rushing touchdown by James Cook. Green Bay's defense held down the stretch to seal the 30–27 final.
+- **Quarter Scores:** Buffalo **7 – 6 – 14 – 13 (40)** | Green Bay **3 – 20 – 7 – 7 (37)**.
+- **Josh Allen (BUF QB):** Completed 28 of 34 passes for **256 yards, 4 passing touchdowns, and 1 interception**, and scored the game-winning rushing touchdown on a quarterback sneak with **21 seconds remaining**. It marked Allen’s fourth career game with 4+ passing TDs and 1+ rushing TD, tying Drew Brees for the most in NFL history.
+- **Jordan Love (GB QB):** Completed 25 of 35 passes for **282 yards, 3 passing touchdowns, and 0 interceptions**, adding **1 rushing touchdown**, while **Matthew Golden** caught 4 passes for 94 yards and 2 touchdowns and **Josh Jacobs** rushed 19 times for 76 yards and a score.
+- **James Cook III (BUF RB):** Rushed 14 times for **96 yards and 1 touchdown** (his 12th consecutive game with a rushing TD, tying an NFL single-season record) and added a 13-yard receiving touchdown. **D.J. Moore** led Buffalo receivers with 7 catches for 98 yards and 1 TD.
 
-## Franchise and NFL Milestones
-
-- **Josh Allen Surpasses Jim Kelly:** With his touchdown passes against Green Bay, Allen surpassed Hall of Famer Jim Kelly as the Buffalo Bills' all-time leader in career passing touchdowns.
-- **James Cook Streaks into NFL History:** Cook's 34-yard rushing score extended his streak to 12 consecutive games with a rushing touchdown, tying an NFL record.
-
-*Live boxscores and active season totals sync directly from our licensed NFL API route whenever configured on the server.*`,
+*Live season totals sync automatically from our licensed NFL API route whenever configured on the server.*`,
     authorName: 'Bills vs Packers Editorial Desk',
     publishedAt: '2026-12-14T08:00:00Z',
-    updatedAt: '2026-12-14T08:00:00Z',
+    updatedAt: '2026-12-15T08:40:00Z',
     imageUrl: '/images/editorial-lambeau-clash.svg',
     imageAlt: 'Buffalo Bills vs Green Bay Packers Lambeau Field night matchup illustration',
     imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
-    sourceName: 'NFL Regular Season Official Game Summary',
+    sourceName: 'NFL.com, Packers.com & BuffaloBills.com Official Recaps',
     sourceUrl: 'https://www.nfl.com/',
     relatedSlugs: [
+      'bills-packers-december-15-2026-injury-updates-week-15-outlook',
       'buffalo-bills-vs-green-bay-packers-all-time-series-history',
       'josh-allen-vs-jordan-love-quarterback-matchup-profile',
-      'lambeau-field-stadium-weather-gameday-guide',
     ],
   },
   {
@@ -501,13 +539,13 @@ The **Green Bay Packers** defeated the **Buffalo Bills** **30–27** on Sunday N
     title: 'Bills vs Packers All-Time Series History: Every Meeting from 1974 to 2026',
     seoTitle: 'Bills vs Packers History: All-Time Head-to-Head Results (1974–2026)',
     metaDescription:
-      'Complete verified head-to-head history between the Buffalo Bills and Green Bay Packers, covering all 15 NFL regular-season meetings and series records.',
+      'Complete verified head-to-head history between the Buffalo Bills and Green Bay Packers, covering all 15 NFL regular-season meetings and Buffalo’s 11–4 series lead.',
     category: 'Bills vs Packers Updates',
     excerpt:
-      'Across 15 regular-season matchups since 1974, the Buffalo Bills hold a 10–5 series advantage over the Green Bay Packers.',
+      'Across 15 regular-season matchups since 1974, the Buffalo Bills hold an 11–4 series advantage over the Green Bay Packers.',
     contentMarkdown: `## An Interconference Series Defined by Home-Field Grit
 
-Because the **Buffalo Bills** compete in the AFC East and the **Green Bay Packers** reside in the NFC North, the two clubs typically meet once every four years under the NFL's standard scheduling rotation. Since their first matchup on October 6, 1974, the teams have played **15 regular-season games**, with Buffalo leading the all-time series **10–5**.
+Because the **Buffalo Bills** compete in the AFC East and the **Green Bay Packers** reside in the NFC North, the two clubs typically meet once every four years under the NFL's standard scheduling rotation. Since their first matchup on October 6, 1974, the teams have played **15 regular-season games**, with Buffalo leading the all-time series **11–4**.
 
 ## Notable Chapters in the Rivalry
 
@@ -515,14 +553,14 @@ Because the **Buffalo Bills** compete in the AFC East and the **Green Bay Packer
 - **1988–1994 Bills Surge:** Buffalo won four straight games across Rich Stadium, Milwaukee County Stadium, and Lambeau Field.
 - **2014 Orchard Park Upset:** Buffalo's defense stifled Green Bay in a 21–13 victory at Ralph Wilson Stadium.
 - **2018 & 2022 Primetime Swings:** Green Bay shut out Buffalo 22–0 at Lambeau in 2018, before Buffalo answered with a 27–17 Sunday Night Football victory in 2022.
-- **2026 Lambeau Thriller:** Green Bay trimmed Buffalo's series lead to 10–5 with a 30–27 victory on December 13, 2026.
+- **2026 Lambeau Comeback:** Buffalo rallied from 17 points down to win 40–37 on December 13, 2026, extending its series lead to 11–4.
 
 ## Explore Full Match Logs
 
 Visit [Match Results](/match-results) to inspect every game date, stadium, final score, and verified quarter-by-quarter breakdown.`,
     authorName: 'Bills vs Packers Editorial Desk',
     publishedAt: '2026-12-13T18:00:00Z',
-    updatedAt: '2026-12-14T08:00:00Z',
+    updatedAt: '2026-12-15T08:40:00Z',
     imageUrl: '/images/editorial-rivalry-history.svg',
     imageAlt: 'Buffalo Bills vs Green Bay Packers all-time series timeline illustration',
     imageCredit: 'Original editorial graphic — Bills vs Packers Portal',

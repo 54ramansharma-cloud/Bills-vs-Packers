@@ -58,8 +58,9 @@ export default async function GreenBayPackersPage() {
                 Green Bay Packers Team Profile
               </h2>
               <p className="mt-2 max-w-3xl text-sm text-slate-600">
-                Representing the NFC North at historic Lambeau Field (81,441 capacity), Green Bay
-                defeated Buffalo 30–27 in their December 13, 2026 Sunday Night Football meeting.
+                Representing the NFC North at historic Lambeau Field (81,441 capacity), Green Bay (7–6)
+                fell 40–37 to Buffalo in Week 14 Sunday Night Football on December 13, 2026 and hosts the
+                Miami Dolphins in Week 15 on December 20, 2026 (1:00 PM ET / 12:00 PM CT).
               </p>
             </div>
           </div>

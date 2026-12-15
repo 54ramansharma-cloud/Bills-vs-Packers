@@ -50,8 +50,9 @@ export default async function BuffaloBillsPage() {
                 Buffalo Bills Team Profile
               </h2>
               <p className="mt-2 max-w-3xl text-sm text-slate-600">
-                Competing in the AFC East at Highmark Stadium in Orchard Park, New York, Buffalo holds a
-                10–5 all-time regular-season series advantage over the Green Bay Packers since 1974.
+                Competing in the AFC East at Highmark Stadium in Orchard Park, New York, Buffalo holds an
+                11–4 all-time regular-season series advantage over the Green Bay Packers since 1974 and
+                sits at 11–2 entering Week 15 against the Chicago Bears (Dec 19, 2026 at 8:20 PM ET).
               </p>
             </div>
           </div>

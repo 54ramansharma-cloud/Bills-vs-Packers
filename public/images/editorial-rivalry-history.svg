@@ -5,9 +5,9 @@
   <path d="M120 460 L310 405 L500 325 L690 355 L880 245 L1080 275" stroke="#DC2626" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 10"/>
   <text x="120" y="150" fill="#0284C7" font-family="Arial,sans-serif" font-weight="800" font-size="20" letter-spacing="4">ALL-TIME SERIES ARCHIVE • 1974–2026</text>
   <text x="120" y="212" fill="#071738" font-family="Arial,sans-serif" font-weight="900" font-size="50">15 REGULAR SEASON MEETINGS</text>
-  <text x="120" y="262" fill="#334155" font-family="Arial,sans-serif" font-weight="600" font-size="23">BUFFALO LEADS HEAD-TO-HEAD SERIES 10–5</text>
+  <text x="120" y="262" fill="#334155" font-family="Arial,sans-serif" font-weight="600" font-size="23">BUFFALO LEADS HEAD-TO-HEAD SERIES 11–4</text>
   <rect x="120" y="485" width="210" height="44" rx="10" fill="#1D4ED8"/>
-  <text x="225" y="513" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="18">BUF: 10 WINS</text>
+  <text x="225" y="513" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="18">BUF: 11 WINS</text>
   <rect x="350" y="485" width="210" height="44" rx="10" fill="#DC2626"/>
-  <text x="455" y="513" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="18">GB: 5 WINS</text>
+  <text x="455" y="513" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="18">GB: 4 WINS</text>
 </svg>

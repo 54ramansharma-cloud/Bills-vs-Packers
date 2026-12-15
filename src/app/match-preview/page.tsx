@@ -61,7 +61,7 @@ export default async function MatchPreviewPage() {
                   href="/match-results"
                   className="rounded-lg bg-navy-700 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-navy-900"
                 >
-                  All-Time Series (10–5 BUF)
+                  All-Time Series (11–4 BUF)
                 </Link>
               </div>
             </div>
