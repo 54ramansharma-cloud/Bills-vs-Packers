@@ -5,9 +5,19 @@ import { PageHeader } from '@/components/PageHeader';
 import { NewsGridClient } from '@/components/NewsGridClient';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Trending NFL News, Bills 40-37 Recaps & Injury Reports',
+  title: 'Trending NFL News, Bills 40-37, Steelers, J.K. Dobbins & Injury Reports',
   description:
-    'Verified NFL news covering Bills vs Packers 40-37, Josh Allen and Jordan Love highlights, Tucker Kraft injury updates, and Week 14-15 playoff standings.',
+    'Verified NFL news covering Bills vs Packers 40-37, Pittsburgh Steelers MNF vs Jaguars, J.K. Dobbins TD, Dante Moore NFL Draft update, Tucker Kraft injury, and Week 14-15 standings.',
+  keywords: [
+    'bills vs packers',
+    'steelers',
+    'j.k. dobbins',
+    'dante moore',
+    'tucker kraft',
+    'josh allen stats',
+    'jordan love stats',
+    'nfl week 14 scores',
+  ],
   path: '/nfl-news',
 });
 

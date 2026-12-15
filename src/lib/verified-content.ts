@@ -423,6 +423,43 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'mnf-jaguars-17-steelers-9-jk-dobbins-td-dante-moore-nfl-draft-update',
+    title: 'J.K. Dobbins Scores in Jaguars 17–9 Win Over Steelers; Dante Moore Bypassing NFL Draft',
+    seoTitle: 'Steelers vs Jaguars (9-17), J.K. Dobbins TD & Dante Moore NFL Draft Update',
+    metaDescription:
+      'Verified December 15, 2026 NFL & football update: J.K. Dobbins scores in Jacksonville’s 17-9 Monday Night Football win over the Steelers, plus Oregon QB Dante Moore’s 2027 decision.',
+    category: 'Bills vs Packers Updates',
+    excerpt:
+      'Running back J.K. Dobbins scored an 8-yard touchdown in his Jaguars debut against the Pittsburgh Steelers (17–9), while Oregon QB Dante Moore announced his return for 2027.',
+    contentMarkdown: `## Monday Night Football: Jaguars 17, Steelers 9 & J.K. Dobbins Debut
+
+The **Jacksonville Jaguars** defeated the **Pittsburgh Steelers** **17–9** on *Monday Night Football* at EverBank Stadium on December 14, 2026, reshaping the AFC playoff standings behind conference-leading **Buffalo Bills (11–2)**.
+
+- **J.K. Dobbins Immediate Impact:** Signed by Jacksonville on December 7 following his December 2 waiver by the Denver Broncos, **J.K. Dobbins** made his Jaguars debut on Monday night and scored an **8-yard rushing touchdown** in the first half while sharing backfield snaps with a returning Bhayshul Tuten.
+- **Pittsburgh Steelers Playoff Race:** The loss leaves the **Steelers** battling in the crowded AFC Wild Card and AFC North standings alongside Cincinnati and Baltimore, giving Buffalo additional breathing room at the top of the AFC seed race.
+
+## NFL Draft Watch: Dante Moore Returning to Oregon for 2027
+
+In major quarterback news ahead of the 2027 NFL Draft cycle, Oregon Ducks quarterback **Dante Moore** announced that he will pass on the NFL draft for a second straight year and return to Oregon for the 2027 college season under newly hired offensive coordinator Chip Kelly. Moore threw for 926 yards, 9 touchdowns, and 0 interceptions across four 2026 starts before a September concussion ended his season.
+
+## Follow Bills, Packers & AFC Standings
+
+Compare the **11–2 Buffalo Bills** and **7–6 Green Bay Packers** against the rest of the AFC/NFC race on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) pages.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-15T08:58:00Z',
+    updatedAt: '2026-12-15T08:58:00Z',
+    imageUrl: '/images/editorial-broadcast-guide.svg',
+    imageAlt: 'NFL Monday Night Football Steelers vs Jaguars J.K. Dobbins and Dante Moore update graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'NBC Sports, FOX Sports & NFL.com Reports',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
+      'bills-packers-december-15-2026-injury-updates-week-15-outlook',
+      'bills-vs-packers-december-13-2026-lambeau-recap',
+    ],
+  },
+  {
     slug: 'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
     title: '2026 NFL Playoff Picture After Week 14: Bills Clinch Top Seed Pace, Packers Drop to 7–6',
     seoTitle: 'NFL Playoff Picture Week 14 (2026): Bills 11-2, Packers 7-6 & MNF Final',
