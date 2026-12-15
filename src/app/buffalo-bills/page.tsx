@@ -13,9 +13,9 @@ import { NewsGridClient } from '@/components/NewsGridClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Buffalo Bills Hub | Roster, Josh Allen Stats, Schedule & News',
+  title: 'Buffalo Bills Roster, Josh Allen Stats & Schedule',
   description:
-    'Buffalo Bills NFL team portal featuring Josh Allen, James Cook, Dalton Kincaid, active roster stats, Bills schedule, Highmark Stadium weather, and news.',
+    'Buffalo Bills NFL team hub featuring Josh Allen, James Cook, Dalton Kincaid, active roster stats, 2026 schedule, Highmark Stadium weather, and news.',
   path: '/buffalo-bills',
 });
 

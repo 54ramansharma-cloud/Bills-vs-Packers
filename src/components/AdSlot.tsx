@@ -49,6 +49,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
           <>
             <div className="hidden sm:flex justify-center">
               <BannerAdUnit
+                lazy
                 title="In-Article Banner Advertisement"
                 adKey="656a677349ae36d9ccb475a38b00511e"
                 width={468}
@@ -58,6 +59,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
             </div>
             <div className="flex sm:hidden justify-center">
               <BannerAdUnit
+                lazy
                 title="In-Article Mobile Advertisement"
                 adKey="cc0e60fa4970d8d938e877f7f2af91e2"
                 width={300}
@@ -71,6 +73,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
         {placement === 'sidebar' && (
           <div className="flex flex-col items-center gap-4">
             <BannerAdUnit
+              lazy
               title="Sidebar Rectangle Advertisement"
               adKey="cc0e60fa4970d8d938e877f7f2af91e2"
               width={300}
@@ -79,6 +82,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
             />
             <div className="hidden lg:flex items-start justify-center gap-3">
               <BannerAdUnit
+                lazy
                 title="Sidebar Tall Skyscraper Advertisement"
                 adKey="4efbe894bf237ccde49fef31c631d6aa"
                 width={160}
@@ -86,6 +90,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
                 src="https://bicea.org/22/4efbe894bf237ccde49fef31c631d6aa"
               />
               <BannerAdUnit
+                lazy
                 title="Sidebar Compact Skyscraper Advertisement"
                 adKey="7de82f33cffc5c5148502ff3eab43dba"
                 width={160}
@@ -100,6 +105,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
           <>
             <div className="hidden md:flex justify-center">
               <BannerAdUnit
+                lazy
                 title="Footer Leaderboard Advertisement"
                 adKey="fefeb2f6cd3485ef5c963c480d0beada"
                 width={728}
@@ -109,6 +115,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
             </div>
             <div className="hidden sm:flex md:hidden justify-center">
               <BannerAdUnit
+                lazy
                 title="Footer Tablet Advertisement"
                 adKey="656a677349ae36d9ccb475a38b00511e"
                 width={468}
@@ -118,6 +125,7 @@ export function AdSlot({ placement, className = '' }: AdSlotProps) {
             </div>
             <div className="flex sm:hidden justify-center">
               <BannerAdUnit
+                lazy
                 title="Footer Mobile Advertisement"
                 adKey="3e27fd8c5362b8df1a45b6d1c17024d0"
                 width={320}

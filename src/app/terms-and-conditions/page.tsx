@@ -3,7 +3,7 @@ import { buildPageMetadata } from '@/lib/seo';
 import { PageHeader } from '@/components/PageHeader';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Terms and Conditions | Bills vs Packers Portal',
+  title: 'Terms and Conditions',
   description: 'Terms and conditions governing use of Bills vs Packers Portal.',
   path: '/terms-and-conditions',
 });

@@ -29,9 +29,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-display text-sm font-bold uppercase tracking-widest text-white">
+            <h2 className="font-display text-sm font-bold uppercase tracking-widest text-white">
               Match &amp; Teams
-            </h3>
+            </h2>
             <ul className="mt-3 space-y-2 text-sm">
               <li><Link href="/live-score" className="hover:text-skylight-400">Live Score</Link></li>
               <li><Link href="/match-preview" className="hover:text-skylight-400">Match Preview</Link></li>
@@ -46,9 +46,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-display text-sm font-bold uppercase tracking-widest text-white">
+            <h2 className="font-display text-sm font-bold uppercase tracking-widest text-white">
               Company &amp; Policies
-            </h3>
+            </h2>
             <ul className="mt-3 space-y-2 text-sm">
               <li><Link href="/about-us" className="hover:text-skylight-400">About Us</Link></li>
               <li><Link href="/contact-us" className="hover:text-skylight-400">Contact Us</Link></li>

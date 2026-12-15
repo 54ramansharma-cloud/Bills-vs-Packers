@@ -8,7 +8,7 @@ import { TeamComparisonClient } from '@/components/TeamComparisonClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Bills vs Packers Team Comparison | Offense, Defense & Turnovers',
+  title: 'Team Comparison: Passing, Rushing, Defense & Turnovers',
   description:
     'Compare Buffalo Bills vs Green Bay Packers total points, passing yards, rushing yards, total offensive yards, defensive sacks, turnovers, and third-down conversions.',
   path: '/team-comparison',

@@ -39,6 +39,7 @@ export async function generateMetadata({
     imagePath: article.imageUrl,
     publishedTime: article.publishedAt,
     modifiedTime: article.updatedAt,
+    absoluteTitle: true,
   });
 }
 

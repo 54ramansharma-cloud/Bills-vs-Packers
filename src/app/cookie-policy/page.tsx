@@ -3,7 +3,7 @@ import { buildPageMetadata } from '@/lib/seo';
 import { PageHeader } from '@/components/PageHeader';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Cookie Policy | Bills vs Packers Portal',
+  title: 'Cookie Policy',
   description:
     'Cookie Policy for Bills vs Packers Portal covering essential functionality, optional Google Analytics 4, and ad slot configurations.',
   path: '/cookie-policy',

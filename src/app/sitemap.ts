@@ -2,29 +2,31 @@ import type { MetadataRoute } from 'next';
 import { ARTICLES } from '@/lib/verified-content';
 import { getSiteUrl } from '@/lib/seo';
 
-const SITE_LAST_MODIFIED = new Date('2026-12-15T09:00:00Z');
+const CONTENT_LAST_MODIFIED = new Date('2026-12-15T09:00:00Z');
+const POLICY_LAST_MODIFIED = new Date('2026-12-14T12:00:00Z');
 
 const PUBLIC_ROUTES: {
   path: string;
+  lastModified: Date;
   changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'];
   priority: number;
 }[] = [
-  { path: '/', changeFrequency: 'hourly', priority: 1.0 },
-  { path: '/live-score', changeFrequency: 'always', priority: 0.95 },
-  { path: '/match-preview', changeFrequency: 'daily', priority: 0.9 },
-  { path: '/match-results', changeFrequency: 'daily', priority: 0.9 },
-  { path: '/player-statistics', changeFrequency: 'daily', priority: 0.9 },
-  { path: '/team-comparison', changeFrequency: 'daily', priority: 0.85 },
-  { path: '/buffalo-bills', changeFrequency: 'daily', priority: 0.85 },
-  { path: '/green-bay-packers', changeFrequency: 'daily', priority: 0.85 },
-  { path: '/nfl-schedule', changeFrequency: 'daily', priority: 0.85 },
-  { path: '/nfl-news', changeFrequency: 'daily', priority: 0.9 },
-  { path: '/about-us', changeFrequency: 'monthly', priority: 0.4 },
-  { path: '/contact-us', changeFrequency: 'monthly', priority: 0.4 },
-  { path: '/privacy-policy', changeFrequency: 'yearly', priority: 0.3 },
-  { path: '/terms-and-conditions', changeFrequency: 'yearly', priority: 0.3 },
-  { path: '/disclaimer', changeFrequency: 'yearly', priority: 0.3 },
-  { path: '/cookie-policy', changeFrequency: 'yearly', priority: 0.3 },
+  { path: '/', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 1.0 },
+  { path: '/live-score', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.95 },
+  { path: '/match-preview', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.9 },
+  { path: '/match-results', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.9 },
+  { path: '/player-statistics', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.9 },
+  { path: '/team-comparison', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.85 },
+  { path: '/buffalo-bills', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.85 },
+  { path: '/green-bay-packers', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.85 },
+  { path: '/nfl-schedule', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.85 },
+  { path: '/nfl-news', lastModified: CONTENT_LAST_MODIFIED, changeFrequency: 'daily', priority: 0.9 },
+  { path: '/about-us', lastModified: POLICY_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.4 },
+  { path: '/contact-us', lastModified: POLICY_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.4 },
+  { path: '/privacy-policy', lastModified: POLICY_LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
+  { path: '/terms-and-conditions', lastModified: POLICY_LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
+  { path: '/disclaimer', lastModified: POLICY_LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
+  { path: '/cookie-policy', lastModified: POLICY_LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -32,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticEntries: MetadataRoute.Sitemap = PUBLIC_ROUTES.map((route) => ({
     url: `${baseUrl}${route.path}`,
-    lastModified: SITE_LAST_MODIFIED,
+    lastModified: route.lastModified,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));

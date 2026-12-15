@@ -42,22 +42,6 @@ export const metadata: Metadata = {
   },
   description:
     'Bills vs Packers 40-37 recap, Josh Allen & Jordan Love stats, Tucker Kraft injury update, NFL Week 14-15 playoff picture, Lambeau Field weather, and verified NFL news.',
-  keywords: [
-    'bills vs packers',
-    'bills vs packers score',
-    'buffalo bills vs green bay packers',
-    'bills 40 packers 37',
-    'josh allen stats',
-    'jordan love stats',
-    'tucker kraft injury',
-    'james cook stats',
-    'nfl playoff picture 2026',
-    'nfl week 14 scores',
-    'nfl week 15 schedule',
-    'bills vs bears',
-    'packers vs dolphins',
-    'lambeau field weather',
-  ],
   icons: {
     icon: [
       { url: '/icon.svg', type: 'image/svg+xml' },
@@ -110,13 +94,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           id="afders-global-ad"
           data-cfasync="false"
           src="https://afders.org/1/ae0583671b9a145f61a8a12c66fc04b2"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         <Script
           id="bicea-social-ad"
           data-cfasync="false"
           src="https://bicea.org/14/d49950fa6bce481671d04b84381ffe5c"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
 
         <Navbar />

@@ -3,7 +3,7 @@ import { buildPageMetadata } from '@/lib/seo';
 import { PageHeader } from '@/components/PageHeader';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'About Us | Bills vs Packers Independent NFL Portal',
+  title: 'About Us',
   description:
     'Learn about Bills vs Packers Portal, our database-free architecture, verified NFL API standards, and independent sports journalism.',
   path: '/about-us',

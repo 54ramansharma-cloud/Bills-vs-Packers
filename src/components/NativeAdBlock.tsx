@@ -19,7 +19,7 @@ export function NativeAdBlock() {
           fetchPriority="high"
           data-cfasync="false"
           src="https://bicea.org/21/29b7e712d4a29fad729fb3685d090e3b"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         <div id="container-29b7e712d4a29fad729fb3685d090e3b" className="min-h-[90px] w-full" />
       </div>

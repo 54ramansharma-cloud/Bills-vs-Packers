@@ -3,7 +3,7 @@ import { buildPageMetadata } from '@/lib/seo';
 import { PageHeader } from '@/components/PageHeader';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Disclaimer | Independent NFL Information Notice',
+  title: 'Disclaimer & Trademark Notice',
   description:
     'Disclaimer confirming Bills vs Packers Portal is independently operated and unaffiliated with the NFL, Buffalo Bills, or Green Bay Packers.',
   path: '/disclaimer',

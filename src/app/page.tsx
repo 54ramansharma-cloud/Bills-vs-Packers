@@ -30,8 +30,9 @@ export const dynamic = 'force-dynamic';
 export const metadata: Metadata = buildPageMetadata({
   title: 'Bills vs Packers | Buffalo Bills vs Green Bay Packers Live Score, Stats & News',
   description:
-    'Bills vs Packers live match center, Buffalo Bills vs Green Bay Packers scores, Josh Allen and Jordan Love stats, NFL schedule, Lambeau Field weather, and verified news.',
+    'Bills vs Packers 40-37 recap, live match center, Josh Allen and Jordan Love stats, NFL schedule, Lambeau Field weather, and verified NFL coverage.',
   path: '/',
+  absoluteTitle: true,
 });
 
 const MATCHUP_FAQS = [

@@ -3,7 +3,7 @@ import { buildPageMetadata } from '@/lib/seo';
 import { PageHeader } from '@/components/PageHeader';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Privacy Policy | Bills vs Packers Portal',
+  title: 'Privacy Policy',
   description:
     'Privacy Policy explaining our zero-database design, API security, and minimal visitor data practices.',
   path: '/privacy-policy',

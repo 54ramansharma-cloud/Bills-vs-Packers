@@ -8,9 +8,17 @@ interface BannerAdUnitProps {
   height: number;
   src: string;
   title: string;
+  lazy?: boolean;
 }
 
-export function BannerAdUnit({ adKey, width, height, src, title }: BannerAdUnitProps) {
+export function BannerAdUnit({
+  adKey,
+  width,
+  height,
+  src,
+  title,
+  lazy = false,
+}: BannerAdUnitProps) {
   const safeDoc = `<!doctype html>
 <html>
   <head>
@@ -39,6 +47,7 @@ export function BannerAdUnit({ adKey, width, height, src, title }: BannerAdUnitP
       srcDoc={safeDoc}
       width={width}
       height={height}
+      loading={lazy ? 'lazy' : 'eager'}
       scrolling="no"
       sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation"
       className="max-w-full border-0 overflow-hidden"

@@ -13,17 +13,9 @@ import { NewsGridClient } from '@/components/NewsGridClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Green Bay Packers Hub | Jordan Love, Tucker Kraft, Lambeau Field & News',
+  title: 'Green Bay Packers Roster, Jordan Love & Tucker Kraft Stats',
   description:
     'Green Bay Packers NFL team hub featuring Jordan Love and Tucker Kraft updates, active Packers roster, Lambeau Field weather, 2026 schedule, and verified news.',
-  keywords: [
-    'green bay packers',
-    'bills vs packers',
-    'jordan love stats',
-    'tucker kraft',
-    'lambeau field',
-    'packers schedule',
-  ],
   path: '/green-bay-packers',
 });
 

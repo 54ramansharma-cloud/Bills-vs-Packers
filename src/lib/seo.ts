@@ -3,7 +3,10 @@ import type { Article, LiveMatchData } from '@/types/nfl';
 
 export function getSiteUrl(): string {
   const configured = (process.env.NEXT_PUBLIC_SITE_URL || '').trim();
-  if (configured) return configured.replace(/\/+$/, '');
+  if (configured) {
+    const withProto = /^https?:\/\//i.test(configured) ? configured : `https://${configured}`;
+    return withProto.replace(/\/+$/, '');
+  }
   if (process.env.VERCEL_PROJECT_PRODUCTION_URL) {
     return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
   }
@@ -17,22 +20,22 @@ export function buildPageMetadata({
   title,
   description,
   path,
-  keywords,
   type = 'website',
   imagePath = '/images/editorial-lambeau-clash.svg',
   publishedTime,
   modifiedTime,
   noIndex = false,
+  absoluteTitle = false,
 }: {
   title: string;
   description: string;
   path: string;
-  keywords?: string[];
   type?: 'website' | 'article';
   imagePath?: string;
   publishedTime?: string;
   modifiedTime?: string;
   noIndex?: boolean;
+  absoluteTitle?: boolean;
 }): Metadata {
   const siteUrl = getSiteUrl();
   const cleanPath = path === '/' ? '/' : `/${path.replace(/^\/+|\/+$/g, '')}`;
@@ -40,9 +43,8 @@ export function buildPageMetadata({
   const imageUrl = imagePath.startsWith('http') ? imagePath : `${siteUrl}${imagePath}`;
 
   return {
-    title,
+    title: absoluteTitle ? { absolute: title } : title,
     description,
-    ...(keywords && keywords.length ? { keywords } : {}),
     alternates: {
       canonical: canonicalUrl,
     },
@@ -82,11 +84,17 @@ export function organizationJsonLd() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${siteUrl}/#organization`,
     name: 'Bills vs Packers Portal',
     url: siteUrl,
-    logo: `${siteUrl}/favicon.svg`,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${siteUrl}/apple-icon`,
+      width: 180,
+      height: 180,
+    },
     description:
-      'Independent NFL sports information blog covering Buffalo Bills vs Green Bay Packers live scores, stats, schedules, and news.',
+      'Independent NFL sports information portal covering Buffalo Bills vs Green Bay Packers live scores, stats, schedules, and news.',
   };
 }
 
@@ -95,8 +103,13 @@ export function websiteJsonLd() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': `${siteUrl}/#website`,
     name: 'Bills vs Packers Portal',
     url: siteUrl,
+    inLanguage: 'en-US',
+    publisher: {
+      '@id': `${siteUrl}/#organization`,
+    },
     potentialAction: {
       '@type': 'SearchAction',
       target: `${siteUrl}/nfl-news?q={search_term_string}`,
@@ -112,11 +125,10 @@ export function webPageJsonLd(title: string, description: string, path: string) 
     '@type': 'WebPage',
     name: title,
     description,
+    inLanguage: 'en-US',
     url: `${siteUrl}${path}`,
     isPartOf: {
-      '@type': 'WebSite',
-      name: 'Bills vs Packers Portal',
-      url: siteUrl,
+      '@id': `${siteUrl}/#website`,
     },
   };
 }
@@ -142,22 +154,31 @@ export function articleJsonLd(article: Article) {
     '@type': 'Article',
     headline: article.title,
     description: article.metaDescription,
+    articleSection: article.category,
+    inLanguage: 'en-US',
+    isAccessibleForFree: true,
     datePublished: article.publishedAt,
     dateModified: article.updatedAt,
     author: {
       '@type': 'Organization',
       name: article.authorName,
+      url: siteUrl,
     },
     publisher: {
       '@type': 'Organization',
       name: 'Bills vs Packers Portal',
       logo: {
         '@type': 'ImageObject',
-        url: `${siteUrl}/favicon.svg`,
+        url: `${siteUrl}/apple-icon`,
+        width: 180,
+        height: 180,
       },
     },
     image: [`${siteUrl}${article.imageUrl}`],
-    mainEntityOfPage: `${siteUrl}/nfl-news/${article.slug}`,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `${siteUrl}/nfl-news/${article.slug}`,
+    },
   };
 }
 

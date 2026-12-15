@@ -13,7 +13,7 @@ import { NewsGridClient } from '@/components/NewsGridClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Bills vs Packers Match Preview | Scouting, Weather & Where to Watch',
+  title: 'Match Preview, Scouting & Lambeau Field Weather',
   description:
     'Buffalo Bills vs Green Bay Packers match preview with team comparison metrics, Lambeau Field weather conditions, and verified TV/streaming details.',
   path: '/match-preview',

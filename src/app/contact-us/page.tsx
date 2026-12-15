@@ -4,7 +4,7 @@ import { PageHeader } from '@/components/PageHeader';
 import { ContactFormClient } from '@/components/ContactFormClient';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Contact Us | Bills vs Packers Portal',
+  title: 'Contact Us',
   description: 'Contact the Bills vs Packers independent editorial and technical team.',
   path: '/contact-us',
 });
