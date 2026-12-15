@@ -5,9 +5,9 @@ import { PageHeader } from '@/components/PageHeader';
 import { NewsGridClient } from '@/components/NewsGridClient';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'NFL News | Bills vs Packers Reports, Recaps & Player Analysis',
+  title: 'Trending NFL News, Bills 40-37 Recaps & Injury Reports',
   description:
-    'Original, verified NFL news covering Buffalo Bills, Green Bay Packers, Josh Allen, Jordan Love, Lambeau Field weather, and broadcast guides.',
+    'Verified NFL news covering Bills vs Packers 40-37, Josh Allen and Jordan Love highlights, Tucker Kraft injury updates, and Week 14-15 playoff standings.',
   path: '/nfl-news',
 });
 

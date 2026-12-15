@@ -9,9 +9,9 @@ import { HistoryListClient } from '@/components/HistoryListClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Bills vs Packers Match Results | Scores & All-Time History (1974–2026)',
+  title: 'Match Results: Bills 40, Packers 37 & All-Time History',
   description:
-    'Verified Buffalo Bills vs Green Bay Packers final scores, quarter-by-quarter breakdowns, and complete 15-game head-to-head series history.',
+    'Verified Buffalo Bills vs Green Bay Packers results including Bills 40-37 at Lambeau Field (Dec 13, 2026) and the complete 15-game series archive (11-4 BUF).',
   path: '/match-results',
 });
 

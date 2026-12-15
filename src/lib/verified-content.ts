@@ -423,6 +423,45 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
+    title: '2026 NFL Playoff Picture After Week 14: Bills Clinch Top Seed Pace, Packers Drop to 7–6',
+    seoTitle: 'NFL Playoff Picture Week 14 (2026): Bills 11-2, Packers 7-6 & MNF Final',
+    metaDescription:
+      'Updated December 15, 2026 NFL playoff standings after Bills 40-37 over Packers and Jaguars 17-9 over Steelers, plus AFC/NFC seeds and Week 15 outlook.',
+    category: 'Bills vs Packers Updates',
+    excerpt:
+      'How Buffalo’s five-straight-TD comeback to 11–2, Green Bay’s slide to 7–6, and Week 14 results shaped the AFC and NFC playoff race entering Week 15.',
+    contentMarkdown: `## AFC & NFC Playoff Impact After Week 14
+
+With four regular-season games left on the 2026 NFL calendar, Week 14 delivered sweeping shifts across both conferences—headlined by the **Buffalo Bills** rallying from 17 points down to beat the **Green Bay Packers** **40–37** at Lambeau Field.
+
+## Buffalo Bills (11–2) Hold AFC No. 1 Seed Pace
+
+Scoring touchdowns on five consecutive possessions after trailing 30–13 in the third quarter, **Josh Allen** (28/34, 256 yards, 4 passing TDs, plus the game-winning 1-yard QB sneak with 21 seconds left) and **James Cook** (117 total yards, 2 TDs) kept Buffalo at **11–2** atop the AFC East and the conference seed race ahead of **Denver (10–3)**, **Cincinnati (9–4)**, **Kansas City (9–4)**, and **Jacksonville** (which beat **Pittsburgh** **17–9** on December 14 Monday Night Football).
+
+## Green Bay Packers (7–6) Wild Card Margin Tightens
+
+Despite **Jordan Love** throwing for 282 yards and 3 touchdowns with zero interceptions (4 total TDs) and **Matthew Golden** hauling in 2 touchdowns, Green Bay fell to **7–6** and slipped a game behind the NFC’s final Wild Card spot—compounded by tight end **Tucker Kraft** (4 catches, 47 yards) exiting with a non-ACL left-knee injury.
+
+## Notable Week 14 NFL Scoreboard & Week 15 Lookahead
+
+- **Bills 40, Packers 37** | **Jaguars 17, Steelers 9 (MNF)** | **49ers 27, Rams 12** | **Bengals 30, Chiefs 20** | **Broncos 24, Jets 22**
+- **Week 15 Ahead:** Buffalo hosts the **Chicago Bears** on Saturday, Dec 19 (8:20 PM ET), while Green Bay hosts the **Miami Dolphins** on Sunday, Dec 20 (1:00 PM ET).`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-15T08:52:00Z',
+    updatedAt: '2026-12-15T08:52:00Z',
+    imageUrl: '/images/editorial-rivalry-history.svg',
+    imageAlt: '2026 NFL Week 14 playoff picture Bills 11-2 and Packers 7-6 standings graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'NFL.com, Packers.com & Fox Sports Week 14 Standings',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'bills-packers-december-15-2026-injury-updates-week-15-outlook',
+      'bills-vs-packers-december-13-2026-lambeau-recap',
+      'tucker-kraft-packers-tight-end-bills-matchup-update',
+    ],
+  },
+  {
     slug: 'bills-packers-december-15-2026-injury-updates-week-15-outlook',
     title: 'Dec 15 NFL Update: Bills-Packers Injury Report, MNF Recap & Week 15 Schedule',
     seoTitle: 'Dec 15 Update: Bills vs Packers Injuries, Week 15 Schedule & MNF Final',

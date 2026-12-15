@@ -7,9 +7,9 @@ import { PlayerStatsClient } from '@/components/PlayerStatsClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Bills vs Packers Player Statistics | Josh Allen, Jordan Love, James Cook & Dalton Kincaid',
+  title: 'Player Stats: Josh Allen, Jordan Love, James Cook & Tucker Kraft',
   description:
-    'Live API-backed player statistics and official active rosters for Buffalo Bills and Green Bay Packers, covering passing yards, touchdowns, rushing, receiving, tackles, sacks, and interceptions.',
+    'NFL player statistics and official rosters for Buffalo Bills and Green Bay Packers featuring Josh Allen, Jordan Love, James Cook, Dalton Kincaid, and Tucker Kraft.',
   path: '/player-statistics',
 });
 

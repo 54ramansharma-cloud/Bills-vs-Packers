@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { buildPageMetadata, sportsEventJsonLd, webPageJsonLd } from '@/lib/seo';
+import { buildPageMetadata, faqPageJsonLd, sportsEventJsonLd, webPageJsonLd } from '@/lib/seo';
 import {
   getMatchupCenterData,
   getPlayersAndComparisonData,
@@ -34,6 +34,29 @@ export const metadata: Metadata = buildPageMetadata({
   path: '/',
 });
 
+const MATCHUP_FAQS = [
+  {
+    question: 'What was the final score of Bills vs Packers on December 13, 2026?',
+    answer:
+      'The Buffalo Bills defeated the Green Bay Packers 40–37 at Lambeau Field on Sunday Night Football (quarter scores: BUF 7-6-14-13, GB 3-20-7-7). Josh Allen scored the game-winning 1-yard QB sneak with 21 seconds remaining.',
+  },
+  {
+    question: 'What is the all-time head-to-head record between the Bills and Packers?',
+    answer:
+      'Across 15 regular-season NFL meetings from 1974 through December 2026, the Buffalo Bills lead the all-time series 11–4 over the Green Bay Packers.',
+  },
+  {
+    question: 'What is Tucker Kraft’s injury update after the Bills vs Packers game?',
+    answer:
+      'Green Bay Packers tight end Tucker Kraft exited in the first half with a left-knee injury after recording 4 catches for 47 yards. Coach Matt LaFleur confirmed post-game that it is not an ACL tear, though his late-season availability remains under evaluation.',
+  },
+  {
+    question: 'When do the Buffalo Bills and Green Bay Packers play in Week 15?',
+    answer:
+      'In Week 15 of the 2026 NFL season, the Buffalo Bills (11–2) host the Chicago Bears on Saturday, December 19, 2026 at 8:20 PM ET, and the Green Bay Packers (7–6) host the Miami Dolphins on Sunday, December 20, 2026 at 1:00 PM ET.',
+  },
+];
+
 export default async function HomePage() {
   const [matchCenter, playersData, schedule, lambeauWeather, highmarkWeather] =
     await Promise.all([
@@ -46,6 +69,7 @@ export default async function HomePage() {
 
   const seriesSummary = getSeriesSummary();
   const eventSchema = sportsEventJsonLd(matchCenter.match);
+  const faqSchema = faqPageJsonLd(MATCHUP_FAQS);
 
   return (
     <>
@@ -57,6 +81,7 @@ export default async function HomePage() {
         )}
       />
       {eventSchema && <JsonLd data={eventSchema} />}
+      {faqSchema && <JsonLd data={faqSchema} />}
 
       <HeroMatchup matchCenter={matchCenter} />
 
@@ -100,6 +125,22 @@ export default async function HomePage() {
         showControls={true}
         title="Recent NFL News & Related Coverage"
       />
+
+      <section className="border-t border-sky-200/80 py-10">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <h2 className="font-display text-2xl font-extrabold uppercase text-navy-950 sm:text-3xl">
+            Bills vs Packers Quick Facts &amp; FAQ
+          </h2>
+          <div className="mt-5 grid gap-4 md:grid-cols-2">
+            {MATCHUP_FAQS.map((faq) => (
+              <div key={faq.question} className="editorial-card rounded-xl p-5">
+                <h3 className="font-display text-lg font-bold text-navy-950">{faq.question}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </>
   );
 }

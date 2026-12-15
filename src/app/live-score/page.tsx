@@ -9,9 +9,9 @@ import { JsonLd } from '@/components/JsonLd';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Bills vs Packers Live Score | Quarter Scores & Play-by-Play',
+  title: 'Live Score, Quarter Scores & Play-by-Play',
   description:
-    'Live Buffalo Bills vs Green Bay Packers scoreboard, quarter-by-quarter scoring, game clock, possession tracker, and scoring updates.',
+    'Live Buffalo Bills vs Green Bay Packers scoreboard, Bills 40-37 Week 14 quarter-by-quarter box score, game clock, and scoring updates.',
   path: '/live-score',
 });
 

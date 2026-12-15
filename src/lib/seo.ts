@@ -188,3 +188,19 @@ export function sportsEventJsonLd(match: LiveMatchData | null) {
     },
   };
 }
+
+export function faqPageJsonLd(items: { question: string; answer: string }[]) {
+  if (!items.length) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  };
+}
