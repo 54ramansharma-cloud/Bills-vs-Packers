@@ -423,6 +423,88 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
+    title: 'Dec 17 NFL Update: Packers Place Tucker Kraft on IR; Bills vs Bears & Packers vs Dolphins Week 15 Report',
+    seoTitle: 'Dec 17 Update: Tucker Kraft Placed on IR, Bills vs Bears & Packers Week 15 Report',
+    metaDescription:
+      'Verified December 17, 2026 NFL Week 15 update: Green Bay places TE Tucker Kraft on Injured Reserve (MCL tear), Greg Rousseau returns to limited practice for Buffalo, plus Bears vs Bills & Dolphins vs Packers previews.',
+    category: 'Bills vs Packers Updates',
+    excerpt:
+      'Green Bay officially placed TE Tucker Kraft on season-ending Injured Reserve (torn MCL) ahead of Sunday vs Miami, while DE Greg Rousseau returned to limited practice for 11–2 Buffalo ahead of Saturday night vs Chicago.',
+    contentMarkdown: `## Green Bay Packers Week 15 Update: Tucker Kraft Placed on IR (Dec 16–17, 2026)
+
+Following Sunday night’s **40–37** loss to Buffalo, the **Green Bay Packers (7–6)** made major roster and injury updates ahead of Week 15 against the **Miami Dolphins** (Sunday, December 20, 2026 at 1:00 PM ET, Lambeau Field):
+
+- **TE Tucker Kraft (Injured Reserve — Season-Ending MCL Tear):** While post-game imaging confirmed Kraft’s ACL remained intact, Green Bay officially placed him on **Injured Reserve** on Wednesday, December 16 with a significant left-knee **MCL tear** expected to require season-ending surgery.
+- **CB Brandon Cisse (Out):** Sidelined by a high-ankle sprain suffered in Week 14.
+- **Mid-Week Practice Report (Dec 16):** **DT Karl Brooks** (knee) and **Edge Lukas Van Ness** (toe/biceps) did not practice in Wednesday’s estimated walkthrough. **RB Josh Jacobs** (finger/quadricep), **Edge Micah Parsons** (knee), **G Aaron Banks** (elbow/shoulder), **WR Skyy Moore** (ribs), and **DT Warren Brinson** (groin) were listed as limited, while **QB Jordan Love** is healthy with no injury designation.
+
+## Buffalo Bills (11–2) Week 15 Update vs Chicago Bears (11–2)
+
+The **Buffalo Bills** host the fellow **11–2 Chicago Bears** in a marquee Saturday night clash on **December 19, 2026 at 8:20 PM ET** at Highmark Stadium (**CBS**):
+
+- **QB Josh Allen:** Healthy and not listed on the Week 15 injury report.
+- **DE Greg Rousseau (Knee):** Returned to practice on a limited basis for back-to-back sessions after missing Week 14 at Lambeau Field, boosting optimism for a Saturday return.
+- **Other Roster Notes:** Center **Connor McGovern** (ribs) and cornerback **Christian Benford** (stinger) both avoided the initial Week 15 injury report after minor scares against Green Bay. **DL T.J. Sanders** (shoulder) practiced in full, while **TE Keleki Latu** (thumb) did not participate.
+
+Track live kickoffs, active rosters, and Lambeau/Highmark weather on our [NFL Schedule](/nfl-schedule) and [Match Preview](/match-preview) pages.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-17T04:50:00Z',
+    updatedAt: '2026-12-17T04:50:00Z',
+    imageUrl: '/images/editorial-lambeau-clash.svg',
+    imageAlt: 'December 17 2026 NFL Week 15 Bills vs Bears and Packers vs Dolphins injury report graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'Packers.com, BuffaloBills.com & NFL.com Week 15 Reports',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'tnf-49ers-vs-chargers-december-17-2026-week-15-preview-injury-report',
+      'tucker-kraft-packers-tight-end-bills-matchup-update',
+      'bills-vs-packers-december-13-2026-lambeau-recap',
+    ],
+  },
+  {
+    slug: 'tnf-49ers-vs-chargers-december-17-2026-week-15-preview-injury-report',
+    title: 'Thursday Night Football Dec 17, 2026: 49ers at Chargers Week 15 Preview, TV & Injury Report',
+    seoTitle: '49ers vs Chargers TNF Preview (Dec 17, 2026): Time, Prime Video & Injury Report',
+    metaDescription:
+      'Tonight’s NFL Thursday Night Football preview (December 17, 2026): San Francisco 49ers (12-1) at Los Angeles Chargers (2-11) at SoFi Stadium, 8:15 PM ET on Prime Video, plus final Week 15 injury report.',
+    category: 'Bills vs Packers Updates',
+    excerpt:
+      'Week 15 kicks off tonight as the NFC West champion 49ers (12–1) visit the Chargers (2–11) at SoFi Stadium (8:15 PM ET, Prime Video) with Derwin James Jr. questionable to return.',
+    contentMarkdown: `## Week 15 Thursday Night Football Matchup Details
+
+NFL Week 15 opens tonight (**Thursday, December 17, 2026**) with an interconference matchup at SoFi Stadium in Inglewood, California:
+
+- **Matchup:** San Francisco 49ers (12–1) at Los Angeles Chargers (2–11)
+- **Kickoff Time:** 8:15 PM ET (5:15 PM PT)
+- **Venue:** SoFi Stadium — Inglewood, CA
+- **Where to Watch:** Exclusive live stream on **Amazon Prime Video** and mobile coverage via **NFL+**
+
+## NFC No. 1 Seed Chase & Chargers Storylines
+
+Riding a six-game winning streak after locking up the NFC West division title against the Rams, the **San Francisco 49ers** enter on a short week looking to maintain control of the NFC’s top playoff seed. Meanwhile, the **Los Angeles Chargers** face a steep primetime test while potentially welcoming back All-Pro safety **Derwin James Jr.** from a lengthy absence since Week 3.
+
+## Final TNF Week 15 Injury Report
+
+- **San Francisco 49ers:** **CB Deommodore Lenoir** (knee) is **OUT**. **WR Mike Evans** (Achilles), **WR Deebo Samuel Sr.** (shoulder), **OL Dominick Puni** (knee), and **LB Dre Greenlaw** (neck) are listed as **Questionable**.
+- **Los Angeles Chargers:** **LB Daiyan Henley** (knee) and **RB Kimani Vidal** (knee) are **OUT**. **S Derwin James Jr.** (hamstring), **WR Tre’ Harris** (back), and **T Travis Burke** (shoulder) are **Questionable**, while **TE David Njoku** (shoulder) carries no game designation.
+
+Follow full AFC and NFC matchups across Week 15 on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) pages.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-17T04:40:00Z',
+    updatedAt: '2026-12-17T04:40:00Z',
+    imageUrl: '/images/editorial-broadcast-guide.svg',
+    imageAlt: 'December 17 2026 Thursday Night Football 49ers at Chargers Week 15 preview graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'NFL.com, 49ers.com & Chargers.com Week 15 Injury Reports',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
+      'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
+      'how-to-watch-bills-vs-packers-nfl-broadcast-guide',
+    ],
+  },
+  {
     slug: 'mnf-jaguars-17-steelers-9-jk-dobbins-td-dante-moore-nfl-draft-update',
     title: 'J.K. Dobbins Scores in Jaguars 17–9 Win Over Steelers; Dante Moore Bypassing NFL Draft',
     seoTitle: 'Steelers vs Jaguars (9-17), J.K. Dobbins TD & Dante Moore NFL Draft Update',
@@ -553,9 +635,9 @@ Track live kickoffs and updated roster stats on our [NFL Schedule](/nfl-schedule
 
 Green Bay Packers tight end **Tucker Kraft** (#85) entered the 2026 NFL season as a centerpiece of Green Bay’s passing and blocking packages after signing a four-year contract extension in September 2026.
 
-## Week 14 Bills vs Packers Context
+## Dec 16–17, 2026 Update: Placed on Injured Reserve (MCL Tear)
 
-During the December 13, 2026 *Sunday Night Football* matchup (Buffalo Bills 40, Green Bay Packers 37) at Lambeau Field, Kraft exited in the first quarter with a left-knee injury following a hit from safety Cole Bishop. Head coach Matt LaFleur confirmed post-game that the injury is **not** an ACL tear, though Kraft’s status down the stretch remains under evaluation ahead of Green Bay’s Week 15 matchup against the Miami Dolphins.
+During the December 13, 2026 *Sunday Night Football* matchup (Buffalo Bills 40, Green Bay Packers 37) at Lambeau Field, Kraft exited in the first quarter with a left-knee injury following a hit from safety Cole Bishop. While coach Matt LaFleur confirmed post-game that Kraft’s ACL remained intact, Green Bay officially placed Kraft on **Injured Reserve** on **Wednesday, December 16, 2026**, after further evaluation revealed a significant **MCL tear** expected to require season-ending surgery ahead of Green Bay’s Week 15 matchup against the Miami Dolphins.
 
 ## Related NFL Roster & Matchup Tracking
 
@@ -563,7 +645,7 @@ During the December 13, 2026 *Sunday Night Football* matchup (Buffalo Bills 40, 
 - Explore broader weekly league matchups—including *Giants vs Seahawks*, *Chargers vs Raiders*, *Colts vs Eagles*, *Broncos vs Jets*, *Falcons vs Browns*, *Titans vs Lions* (featuring safety Chuck Clark), *Texans vs Commanders*, *Buccaneers vs Ravens*, and *Saints vs Panthers*—via our [NFL Schedule](/nfl-schedule) hub.`,
     authorName: 'Bills vs Packers Editorial Desk',
     publishedAt: '2026-12-14T11:30:00Z',
-    updatedAt: '2026-12-15T08:40:00Z',
+    updatedAt: '2026-12-17T04:45:00Z',
     imageUrl: '/images/editorial-lambeau-clash.svg',
     imageAlt: 'Green Bay Packers tight end Tucker Kraft and Bills vs Packers Week 14 report graphic',
     imageCredit: 'Original editorial graphic — Bills vs Packers Portal',

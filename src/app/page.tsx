@@ -49,12 +49,12 @@ const MATCHUP_FAQS = [
   {
     question: 'What is Tucker Kraft’s injury update after the Bills vs Packers game?',
     answer:
-      'Green Bay Packers tight end Tucker Kraft exited in the first half with a left-knee injury after recording 4 catches for 47 yards. Coach Matt LaFleur confirmed post-game that it is not an ACL tear, though his late-season availability remains under evaluation.',
+      'Green Bay Packers tight end Tucker Kraft exited in the first half with a left-knee injury after recording 4 catches for 47 yards. Although his ACL remained intact, Green Bay placed Kraft on Injured Reserve on December 16, 2026, with a season-ending MCL tear requiring surgery.',
   },
   {
     question: 'When do the Buffalo Bills and Green Bay Packers play in Week 15?',
     answer:
-      'In Week 15 of the 2026 NFL season, the Buffalo Bills (11–2) host the Chicago Bears on Saturday, December 19, 2026 at 8:20 PM ET, and the Green Bay Packers (7–6) host the Miami Dolphins on Sunday, December 20, 2026 at 1:00 PM ET.',
+      'In Week 15 of the 2026 NFL season, the Buffalo Bills (11–2) host the Chicago Bears (11–2) on Saturday, December 19, 2026 at 8:20 PM ET (CBS), and the Green Bay Packers (7–6) host the Miami Dolphins on Sunday, December 20, 2026 at 1:00 PM ET.',
   },
 ];
 

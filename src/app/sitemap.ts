@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { ARTICLES } from '@/lib/verified-content';
 import { getSiteUrl } from '@/lib/seo';
 
-const CONTENT_LAST_MODIFIED = new Date('2026-12-15T09:00:00Z');
+const CONTENT_LAST_MODIFIED = new Date('2026-12-17T04:55:00Z');
 const POLICY_LAST_MODIFIED = new Date('2026-12-14T12:00:00Z');
 
 const PUBLIC_ROUTES: {
