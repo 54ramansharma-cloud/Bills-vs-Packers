@@ -423,6 +423,86 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
+    title: 'Dec 18 NFL Game Update: Bills vs Bears Final Injury Report, Greg Rousseau Status & Packers vs Dolphins',
+    seoTitle: 'Dec 18 Update: Bills vs Bears Injury Report, Rousseau Questionable & Packers vs Dolphins',
+    metaDescription:
+      'Verified December 18, 2026 NFL Week 15 update: Greg Rousseau questionable for Saturday night Bills (11-2) vs Bears (11-2), D.J. Moore cleared, plus Friday Dolphins vs Packers practice report.',
+    category: 'Bills vs Packers Updates',
+    excerpt:
+      'Buffalo listed DE Greg Rousseau questionable and cleared WR D.J. Moore ahead of Saturday’s 11–2 clash with Chicago (CBS, 8:20 PM ET), while Green Bay monitored Josh Jacobs and Micah Parsons ahead of Sunday vs Miami.',
+    contentMarkdown: `## Saturday Night Showdown: Chicago Bears (11–2) at Buffalo Bills (11–2)
+
+With kickoff set for **Saturday, December 19, 2026 at 8:20 PM ET** at Highmark Stadium (**CBS**), the Buffalo Bills released their final Week 15 injury designations on **December 18, 2026**:
+
+- **DE Greg Rousseau (Knee — Questionable):** Limited in practice all week (Tuesday through Thursday) after sitting out Week 14 against Green Bay; trending toward a possible Saturday return.
+- **TE Keleki Latu (Thumb — Out):** Officially ruled out for Saturday night.
+- **WR D.J. Moore (Knee — Cleared):** Added as a limited participant late in the week but carries **no game designation** and is cleared to play alongside a healthy **Josh Allen**.
+
+## Sunday at Lambeau Field: Miami Dolphins at Green Bay Packers (7–6)
+
+Ahead of Sunday’s **1:00 PM ET** kickoff (Dec 20) at Lambeau Field, Friday practice tracking (Dec 18) highlighted key names on both sides:
+
+- **Green Bay Packers:** **RB Josh Jacobs** (finger/quad/illness), **DT Karl Brooks** (knee), **Edge Lukas Van Ness** (toe/biceps), and **CB Brandon Cisse** (ankle) did not practice Friday. **Edge Micah Parsons** (knee), **G Aaron Banks** (elbow/shoulder), and **WR Skyy Moore** (rib) were limited. **TE Tucker Kraft** is on season-ending IR (MCL tear), while **QB Jordan Love** and **WR Christian Watson** are clear of the injury report.
+- **Miami Dolphins:** **QB Malik Willis** (groin) was limited as he tracks toward a game-time decision returning from IR, alongside limited participation from **RB Ollie Gordon II** (ankle), **TE Greg Dulcich** (ankle), **TE Will Kacmarek** (ankle), and **Trey Moore** (ankle). **S Dante Trader Jr.** (groin/quad) did not practice.
+
+Follow live kickoff coverage, stadium weather, and full schedules on our [NFL Schedule](/nfl-schedule) and [Match Preview](/match-preview) pages.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-18T17:20:00Z',
+    updatedAt: '2026-12-18T17:20:00Z',
+    imageUrl: '/images/editorial-lambeau-clash.svg',
+    imageAlt: 'December 18 2026 NFL Week 15 Bills vs Bears and Packers vs Dolphins game update graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'BuffaloBills.com, Packers.com & NFL.com Week 15 Reports',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'tnf-49ers-31-chargers-21-december-17-2026-final-score-stats-recap',
+      'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
+      'bills-vs-packers-december-13-2026-lambeau-recap',
+    ],
+  },
+  {
+    slug: 'tnf-49ers-31-chargers-21-december-17-2026-final-score-stats-recap',
+    title: '49ers 31, Chargers 21: Brock Purdy & Christian McCaffrey Lead San Francisco to 13–1 on TNF',
+    seoTitle: '49ers 31, Chargers 21 Final Score & Stats | Week 15 TNF Recap (Dec 17, 2026)',
+    metaDescription:
+      'Verified Week 15 Thursday Night Football recap (Dec 17, 2026): San Francisco 49ers beat Los Angeles Chargers 31-21 as Brock Purdy threw for 327 yards and 3 TDs and Christian McCaffrey scored on a 50-yard catch.',
+    category: 'Match Recaps',
+    excerpt:
+      'Brock Purdy threw for 327 yards and three touchdowns while Christian McCaffrey added 113 receiving yards and a 50-yard score as San Francisco defeated Los Angeles 31–21 to open Week 15.',
+    contentMarkdown: `## Thursday Night Football Final: San Francisco 49ers 31, Los Angeles Chargers 21
+
+The **San Francisco 49ers** improved to **13–1** with their seventh consecutive win on *Thursday Night Football* at SoFi Stadium on **December 17, 2026**, defeating the **Los Angeles Chargers** (**2–12**) **31–21** to open NFL Week 15.
+
+## Verified Game & Team Statistics
+
+- **Total Yards:** San Francisco **448** | Los Angeles **349**
+- **Passing Yards:** San Francisco **327** | Los Angeles **291**
+- **Rushing Yards:** San Francisco **121** | Los Angeles **58**
+- **Third-Down Efficiency:** San Francisco **5-of-12** | Los Angeles **1-of-13**
+- **Red Zone & Turnovers:** San Francisco **3-of-5** (2 turnovers) | Los Angeles **2-of-2** (2 turnovers)
+
+## Key Player Highlights
+
+- **Brock Purdy (SF QB):** Completed 24 of 33 passes for **327 yards, 3 touchdowns, and 1 interception** while taking 2 sacks.
+- **Christian McCaffrey (SF RB):** Caught **7 passes for 113 yards and 1 touchdown** (including a **50-yard receiving score**) and added **15 carries for 39 rushing yards**.
+
+Check the rest of Week 15 kickoffs—including **Bears at Bills** on Saturday and **Dolphins at Packers** on Sunday—on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) hubs.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-18T17:15:00Z',
+    updatedAt: '2026-12-18T17:15:00Z',
+    imageUrl: '/images/editorial-broadcast-guide.svg',
+    imageAlt: 'December 17 2026 Thursday Night Football 49ers 31 Chargers 21 final score recap graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'NFL.com, CBS Sports & 49ers.com Box Score',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
+      'tnf-49ers-vs-chargers-december-17-2026-week-15-preview-injury-report',
+      'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
+    ],
+  },
+  {
     slug: 'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
     title: 'Dec 17 NFL Update: Packers Place Tucker Kraft on IR; Bills vs Bears & Packers vs Dolphins Week 15 Report',
     seoTitle: 'Dec 17 Update: Tucker Kraft Placed on IR, Bills vs Bears & Packers Week 15 Report',
@@ -464,14 +544,18 @@ Track live kickoffs, active rosters, and Lambeau/Highmark weather on our [NFL Sc
   },
   {
     slug: 'tnf-49ers-vs-chargers-december-17-2026-week-15-preview-injury-report',
-    title: 'Thursday Night Football Dec 17, 2026: 49ers at Chargers Week 15 Preview, TV & Injury Report',
-    seoTitle: '49ers vs Chargers TNF Preview (Dec 17, 2026): Time, Prime Video & Injury Report',
+    title: 'Thursday Night Football Dec 17, 2026: 49ers 31, Chargers 21 Recap & Pre-Game Report',
+    seoTitle: '49ers vs Chargers TNF (Dec 17, 2026): Final 31-21 Score, Time & Injury Report',
     metaDescription:
-      'Tonight’s NFL Thursday Night Football preview (December 17, 2026): San Francisco 49ers (12-1) at Los Angeles Chargers (2-11) at SoFi Stadium, 8:15 PM ET on Prime Video, plus final Week 15 injury report.',
+      'NFL Week 15 Thursday Night Football coverage (December 17, 2026): San Francisco 49ers defeated the Los Angeles Chargers 31-21 at SoFi Stadium, plus full pre-game injury report.',
     category: 'Bills vs Packers Updates',
     excerpt:
-      'Week 15 kicks off tonight as the NFC West champion 49ers (12–1) visit the Chargers (2–11) at SoFi Stadium (8:15 PM ET, Prime Video) with Derwin James Jr. questionable to return.',
-    contentMarkdown: `## Week 15 Thursday Night Football Matchup Details
+      'Final Result: San Francisco 49ers 31, Los Angeles Chargers 21 at SoFi Stadium—full game recap, box score stats, and pre-kickoff Week 15 injury report.',
+    contentMarkdown: `## Final Result Update: 49ers 31, Chargers 21
+
+The **San Francisco 49ers (13–1)** defeated the **Los Angeles Chargers (2–12)** **31–21** at SoFi Stadium on Thursday night. Read the complete statistical breakdown in our [49ers 31, Chargers 21 TNF Recap](/nfl-news/tnf-49ers-31-chargers-21-december-17-2026-final-score-stats-recap).
+
+## Week 15 Thursday Night Football Matchup Details
 
 NFL Week 15 opens tonight (**Thursday, December 17, 2026**) with an interconference matchup at SoFi Stadium in Inglewood, California:
 
@@ -492,7 +576,7 @@ Riding a six-game winning streak after locking up the NFC West division title ag
 Follow full AFC and NFC matchups across Week 15 on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) pages.`,
     authorName: 'Bills vs Packers Editorial Desk',
     publishedAt: '2026-12-17T04:40:00Z',
-    updatedAt: '2026-12-17T04:40:00Z',
+    updatedAt: '2026-12-18T17:15:00Z',
     imageUrl: '/images/editorial-broadcast-guide.svg',
     imageAlt: 'December 17 2026 Thursday Night Football 49ers at Chargers Week 15 preview graphic',
     imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
