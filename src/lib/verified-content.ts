@@ -423,6 +423,49 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'mike-evans-injury-update-stats-49ers-vs-chargers-december-2026',
+    title: 'Mike Evans Injury Update & Stats After 49ers 31–21 Win Over Los Angeles Chargers',
+    seoTitle: 'Mike Evans Injury Update & Stats: Left Achilles Exit vs Chargers (Dec 2026)',
+    metaDescription:
+      'Verified December 18, 2026 Mike Evans injury update and stats: San Francisco 49ers WR caught 5 passes for 106 yards before leaving Thursday Night Football vs the Los Angeles Chargers with a left Achilles injury.',
+    category: 'Player Reports',
+    excerpt:
+      '49ers wide receiver Mike Evans logged 5 receptions for 106 yards before exiting in the third quarter against the Chargers with a left Achilles tendon injury.',
+    contentMarkdown: `## Mike Evans Injury Update (December 18, 2026)
+
+San Francisco 49ers wide receiver **Mike Evans** left *Thursday Night Football* (**49ers 31, Chargers 21**) in the third quarter on December 17, 2026, after sustaining a **left Achilles tendon injury** and did not return to the contest. Earlier in the 2026 season, Evans had also managed an Achilles issue in his opposite leg, making his recovery timeline one of the biggest NFL Week 15–16 storylines for **13–1** San Francisco.
+
+## Mike Evans Stats vs Los Angeles Chargers
+
+Before departing in the third quarter at SoFi Stadium, Evans paced the 49ers vertical passing game alongside Brock Purdy (327 passing yards, 3 TDs):
+
+- **Receptions:** 5 catches
+- **Receiving Yards:** 106 yards
+- **Touchdowns:** 0
+
+## Los Angeles Chargers Score, Player Stats & Next Game Schedule
+
+The **Los Angeles Chargers** dropped to **2–12** following the **31–21** home loss despite a second-half push led by quarterback **Justin Herbert** (291 passing yards as part of 349 total team yards and 58 rushing yards).
+
+- **Last Result:** 49ers 31, Chargers 21 (Thursday, Dec 17, 2026 — SoFi Stadium)
+- **Next Chargers Game (Week 16):** Los Angeles Chargers at **Miami Dolphins** — **Sunday, December 27, 2026 at 1:00 PM ET (10:00 AM PT)** on **FOX**
+
+Explore full NFL team comparisons and schedules on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) pages.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-18T17:30:00Z',
+    updatedAt: '2026-12-18T17:30:00Z',
+    imageUrl: '/images/editorial-qb-duel.svg',
+    imageAlt: 'Mike Evans injury update and Los Angeles Chargers Week 15 NFL report graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'NFL.com, CBS Sports & Sportsnet Week 15 Reports',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'tnf-49ers-31-chargers-21-december-17-2026-final-score-stats-recap',
+      'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
+      'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
+    ],
+  },
+  {
     slug: 'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
     title: 'Dec 18 NFL Game Update: Bills vs Bears Final Injury Report, Greg Rousseau Status & Packers vs Dolphins',
     seoTitle: 'Dec 18 Update: Bills vs Bears Injury Report, Rousseau Questionable & Packers vs Dolphins',
@@ -463,16 +506,16 @@ Follow live kickoff coverage, stadium weather, and full schedules on our [NFL Sc
   },
   {
     slug: 'tnf-49ers-31-chargers-21-december-17-2026-final-score-stats-recap',
-    title: '49ers 31, Chargers 21: Brock Purdy & Christian McCaffrey Lead San Francisco to 13–1 on TNF',
-    seoTitle: '49ers 31, Chargers 21 Final Score & Stats | Week 15 TNF Recap (Dec 17, 2026)',
+    title: '49ers 31, Chargers 21: Brock Purdy, Mike Evans & Chargers Stats Recap (TNF Dec 17)',
+    seoTitle: 'Chargers vs 49ers (21-31) Final Score, Player Stats & Next Game Schedule',
     metaDescription:
-      'Verified Week 15 Thursday Night Football recap (Dec 17, 2026): San Francisco 49ers beat Los Angeles Chargers 31-21 as Brock Purdy threw for 327 yards and 3 TDs and Christian McCaffrey scored on a 50-yard catch.',
+      'Verified Week 15 Thursday Night Football recap (Dec 17, 2026): San Francisco 49ers beat Los Angeles Chargers 31-21. Brock Purdy threw for 327 yards, Mike Evans had 106 yards before injury, and Justin Herbert threw for 291 yards.',
     category: 'Match Recaps',
     excerpt:
-      'Brock Purdy threw for 327 yards and three touchdowns while Christian McCaffrey added 113 receiving yards and a 50-yard score as San Francisco defeated Los Angeles 31–21 to open Week 15.',
+      'Brock Purdy threw for 327 yards and three touchdowns, Mike Evans posted 106 yards before exiting, and Justin Herbert led Los Angeles’ 291-yard passing effort in San Francisco’s 31–21 win.',
     contentMarkdown: `## Thursday Night Football Final: San Francisco 49ers 31, Los Angeles Chargers 21
 
-The **San Francisco 49ers** improved to **13–1** with their seventh consecutive win on *Thursday Night Football* at SoFi Stadium on **December 17, 2026**, defeating the **Los Angeles Chargers** (**2–12**) **31–21** to open NFL Week 15.
+The **San Francisco 49ers** improved to **13–1** with their seventh consecutive win on *Thursday Night Football* at SoFi Stadium on **December 17, 2026**, defeating the **Los Angeles Chargers** (**2–12**) **31–21** to open NFL Week 15. After trailing 21–7 at halftime, the Chargers scored two late touchdowns before falling short.
 
 ## Verified Game & Team Statistics
 
@@ -482,15 +525,17 @@ The **San Francisco 49ers** improved to **13–1** with their seventh consecutiv
 - **Third-Down Efficiency:** San Francisco **5-of-12** | Los Angeles **1-of-13**
 - **Red Zone & Turnovers:** San Francisco **3-of-5** (2 turnovers) | Los Angeles **2-of-2** (2 turnovers)
 
-## Key Player Highlights
+## Key Player Highlights & Los Angeles Chargers Schedule
 
 - **Brock Purdy (SF QB):** Completed 24 of 33 passes for **327 yards, 3 touchdowns, and 1 interception** while taking 2 sacks.
 - **Christian McCaffrey (SF RB):** Caught **7 passes for 113 yards and 1 touchdown** (including a **50-yard receiving score**) and added **15 carries for 39 rushing yards**.
+- **Mike Evans (SF WR):** Caught **5 passes for 106 yards** before exiting in the third quarter with a **left Achilles tendon injury**.
+- **Justin Herbert (LAC QB):** Directed the Chargers’ passing attack for **291 passing yards** in the second-half comeback bid. Next up, Los Angeles visits the **Miami Dolphins** in Week 16 on **Sunday, December 27, 2026 at 1:00 PM ET (FOX)**.
 
 Check the rest of Week 15 kickoffs—including **Bears at Bills** on Saturday and **Dolphins at Packers** on Sunday—on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) hubs.`,
     authorName: 'Bills vs Packers Editorial Desk',
     publishedAt: '2026-12-18T17:15:00Z',
-    updatedAt: '2026-12-18T17:15:00Z',
+    updatedAt: '2026-12-18T17:30:00Z',
     imageUrl: '/images/editorial-broadcast-guide.svg',
     imageAlt: 'December 17 2026 Thursday Night Football 49ers 31 Chargers 21 final score recap graphic',
     imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
