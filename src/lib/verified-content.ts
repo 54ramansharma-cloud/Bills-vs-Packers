@@ -503,7 +503,7 @@ Check today’s Sunday Packers vs Dolphins gameday status and full schedules on 
     sourceUrl: 'https://www.nfl.com/',
     relatedSlugs: [
       'packers-vs-dolphins-december-20-2026-gameday-jacobs-parsons-brooks-willis',
-      'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
+      'joe-milton-injury-eagles-nfl-standings-jj-watt-russell-wilson-dec-20',
       'bills-vs-packers-december-13-2026-lambeau-recap',
     ],
   },
@@ -539,7 +539,7 @@ Check live Lambeau Field temperatures, wind speeds, and official kickoff details
     sourceUrl: 'https://www.packers.com/',
     relatedSlugs: [
       'bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams',
-      'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
+      'tucker-kraft-packers-tight-end-bills-matchup-update',
       'lambeau-field-stadium-weather-gameday-guide',
     ],
   },
@@ -582,47 +582,8 @@ Explore full NFL team comparisons and schedules on our [NFL Schedule](/nfl-sched
     sourceUrl: 'https://www.nfl.com/',
     relatedSlugs: [
       'tnf-49ers-31-chargers-21-december-17-2026-final-score-stats-recap',
-      'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
-      'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
-    ],
-  },
-  {
-    slug: 'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
-    title: 'Dec 18 NFL Game Update: Bills vs Bears Final Injury Report, Greg Rousseau Status & Packers vs Dolphins',
-    seoTitle: 'Dec 18 Update: Bills vs Bears Injury Report, Rousseau Questionable & Packers vs Dolphins',
-    metaDescription:
-      'Verified December 18, 2026 NFL Week 15 update: Greg Rousseau questionable for Saturday night Bills (11-2) vs Bears (11-2), D.J. Moore cleared, plus Friday Dolphins vs Packers practice report.',
-    category: 'Bills vs Packers Updates',
-    excerpt:
-      'Buffalo listed DE Greg Rousseau questionable and cleared WR D.J. Moore ahead of Saturday’s 11–2 clash with Chicago (CBS, 8:20 PM ET), while Green Bay monitored Josh Jacobs and Micah Parsons ahead of Sunday vs Miami.',
-    contentMarkdown: `## Saturday Night Showdown: Chicago Bears (11–2) at Buffalo Bills (11–2)
-
-With kickoff set for **Saturday, December 19, 2026 at 8:20 PM ET** at Highmark Stadium (**CBS**), the Buffalo Bills released their final Week 15 injury designations on **December 18, 2026**:
-
-- **DE Greg Rousseau (Knee — Questionable):** Limited in practice all week (Tuesday through Thursday) after sitting out Week 14 against Green Bay; trending toward a possible Saturday return.
-- **TE Keleki Latu (Thumb — Out):** Officially ruled out for Saturday night.
-- **WR D.J. Moore (Knee — Cleared):** Added as a limited participant late in the week but carries **no game designation** and is cleared to play alongside a healthy **Josh Allen**.
-
-## Sunday at Lambeau Field: Miami Dolphins at Green Bay Packers (7–6)
-
-Ahead of Sunday’s **1:00 PM ET** kickoff (Dec 20) at Lambeau Field, Friday practice tracking (Dec 18) highlighted key names on both sides:
-
-- **Green Bay Packers:** **RB Josh Jacobs** (finger/quad/illness), **DT Karl Brooks** (knee), **Edge Lukas Van Ness** (toe/biceps), and **CB Brandon Cisse** (ankle) did not practice Friday. **Edge Micah Parsons** (knee), **G Aaron Banks** (elbow/shoulder), and **WR Skyy Moore** (rib) were limited. **TE Tucker Kraft** is on season-ending IR (MCL tear), while **QB Jordan Love** and **WR Christian Watson** are clear of the injury report.
-- **Miami Dolphins:** **QB Malik Willis** (groin) was limited as he tracks toward a game-time decision returning from IR, alongside limited participation from **RB Ollie Gordon II** (ankle), **TE Greg Dulcich** (ankle), **TE Will Kacmarek** (ankle), and **Trey Moore** (ankle). **S Dante Trader Jr.** (groin/quad) did not practice.
-
-Follow live kickoff coverage, stadium weather, and full schedules on our [NFL Schedule](/nfl-schedule) and [Match Preview](/match-preview) pages.`,
-    authorName: 'Bills vs Packers Editorial Desk',
-    publishedAt: '2026-12-18T17:20:00Z',
-    updatedAt: '2026-12-18T17:20:00Z',
-    imageUrl: '/images/editorial-lambeau-clash.svg',
-    imageAlt: 'December 18 2026 NFL Week 15 Bills vs Bears and Packers vs Dolphins game update graphic',
-    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
-    sourceName: 'BuffaloBills.com, Packers.com & NFL.com Week 15 Reports',
-    sourceUrl: 'https://www.nfl.com/',
-    relatedSlugs: [
-      'tnf-49ers-31-chargers-21-december-17-2026-final-score-stats-recap',
-      'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
-      'bills-vs-packers-december-13-2026-lambeau-recap',
+      'joe-milton-injury-eagles-nfl-standings-jj-watt-russell-wilson-dec-20',
+      'bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams',
     ],
   },
   {
@@ -663,213 +624,9 @@ Check the rest of Week 15 kickoffs—including **Bears at Bills** on Saturday an
     sourceName: 'NFL.com, CBS Sports & 49ers.com Box Score',
     sourceUrl: 'https://www.nfl.com/',
     relatedSlugs: [
-      'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
-      'tnf-49ers-vs-chargers-december-17-2026-week-15-preview-injury-report',
-      'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
-    ],
-  },
-  {
-    slug: 'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
-    title: 'Dec 17 NFL Update: Packers Place Tucker Kraft on IR; Bills vs Bears & Packers vs Dolphins Week 15 Report',
-    seoTitle: 'Dec 17 Update: Tucker Kraft Placed on IR, Bills vs Bears & Packers Week 15 Report',
-    metaDescription:
-      'Verified December 17, 2026 NFL Week 15 update: Green Bay places TE Tucker Kraft on Injured Reserve (MCL tear), Greg Rousseau returns to limited practice for Buffalo, plus Bears vs Bills & Dolphins vs Packers previews.',
-    category: 'Bills vs Packers Updates',
-    excerpt:
-      'Green Bay officially placed TE Tucker Kraft on season-ending Injured Reserve (torn MCL) ahead of Sunday vs Miami, while DE Greg Rousseau returned to limited practice for 11–2 Buffalo ahead of Saturday night vs Chicago.',
-    contentMarkdown: `## Green Bay Packers Week 15 Update: Tucker Kraft Placed on IR (Dec 16–17, 2026)
-
-Following Sunday night’s **40–37** loss to Buffalo, the **Green Bay Packers (7–6)** made major roster and injury updates ahead of Week 15 against the **Miami Dolphins** (Sunday, December 20, 2026 at 1:00 PM ET, Lambeau Field):
-
-- **TE Tucker Kraft (Injured Reserve — Season-Ending MCL Tear):** While post-game imaging confirmed Kraft’s ACL remained intact, Green Bay officially placed him on **Injured Reserve** on Wednesday, December 16 with a significant left-knee **MCL tear** expected to require season-ending surgery.
-- **CB Brandon Cisse (Out):** Sidelined by a high-ankle sprain suffered in Week 14.
-- **Mid-Week Practice Report (Dec 16):** **DT Karl Brooks** (knee) and **Edge Lukas Van Ness** (toe/biceps) did not practice in Wednesday’s estimated walkthrough. **RB Josh Jacobs** (finger/quadricep), **Edge Micah Parsons** (knee), **G Aaron Banks** (elbow/shoulder), **WR Skyy Moore** (ribs), and **DT Warren Brinson** (groin) were listed as limited, while **QB Jordan Love** is healthy with no injury designation.
-
-## Buffalo Bills (11–2) Week 15 Update vs Chicago Bears (11–2)
-
-The **Buffalo Bills** host the fellow **11–2 Chicago Bears** in a marquee Saturday night clash on **December 19, 2026 at 8:20 PM ET** at Highmark Stadium (**CBS**):
-
-- **QB Josh Allen:** Healthy and not listed on the Week 15 injury report.
-- **DE Greg Rousseau (Knee):** Returned to practice on a limited basis for back-to-back sessions after missing Week 14 at Lambeau Field, boosting optimism for a Saturday return.
-- **Other Roster Notes:** Center **Connor McGovern** (ribs) and cornerback **Christian Benford** (stinger) both avoided the initial Week 15 injury report after minor scares against Green Bay. **DL T.J. Sanders** (shoulder) practiced in full, while **TE Keleki Latu** (thumb) did not participate.
-
-Track live kickoffs, active rosters, and Lambeau/Highmark weather on our [NFL Schedule](/nfl-schedule) and [Match Preview](/match-preview) pages.`,
-    authorName: 'Bills vs Packers Editorial Desk',
-    publishedAt: '2026-12-17T04:50:00Z',
-    updatedAt: '2026-12-17T04:50:00Z',
-    imageUrl: '/images/editorial-lambeau-clash.svg',
-    imageAlt: 'December 17 2026 NFL Week 15 Bills vs Bears and Packers vs Dolphins injury report graphic',
-    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
-    sourceName: 'Packers.com, BuffaloBills.com & NFL.com Week 15 Reports',
-    sourceUrl: 'https://www.nfl.com/',
-    relatedSlugs: [
-      'tnf-49ers-vs-chargers-december-17-2026-week-15-preview-injury-report',
-      'tucker-kraft-packers-tight-end-bills-matchup-update',
-      'bills-vs-packers-december-13-2026-lambeau-recap',
-    ],
-  },
-  {
-    slug: 'tnf-49ers-vs-chargers-december-17-2026-week-15-preview-injury-report',
-    title: 'Thursday Night Football Dec 17, 2026: 49ers 31, Chargers 21 Recap & Pre-Game Report',
-    seoTitle: '49ers vs Chargers TNF (Dec 17, 2026): Final 31-21 Score, Time & Injury Report',
-    metaDescription:
-      'NFL Week 15 Thursday Night Football coverage (December 17, 2026): San Francisco 49ers defeated the Los Angeles Chargers 31-21 at SoFi Stadium, plus full pre-game injury report.',
-    category: 'Bills vs Packers Updates',
-    excerpt:
-      'Final Result: San Francisco 49ers 31, Los Angeles Chargers 21 at SoFi Stadium—full game recap, box score stats, and pre-kickoff Week 15 injury report.',
-    contentMarkdown: `## Final Result Update: 49ers 31, Chargers 21
-
-The **San Francisco 49ers (13–1)** defeated the **Los Angeles Chargers (2–12)** **31–21** at SoFi Stadium on Thursday night. Read the complete statistical breakdown in our [49ers 31, Chargers 21 TNF Recap](/nfl-news/tnf-49ers-31-chargers-21-december-17-2026-final-score-stats-recap).
-
-## Week 15 Thursday Night Football Matchup Details
-
-NFL Week 15 opens tonight (**Thursday, December 17, 2026**) with an interconference matchup at SoFi Stadium in Inglewood, California:
-
-- **Matchup:** San Francisco 49ers (12–1) at Los Angeles Chargers (2–11)
-- **Kickoff Time:** 8:15 PM ET (5:15 PM PT)
-- **Venue:** SoFi Stadium — Inglewood, CA
-- **Where to Watch:** Exclusive live stream on **Amazon Prime Video** and mobile coverage via **NFL+**
-
-## NFC No. 1 Seed Chase & Chargers Storylines
-
-Riding a six-game winning streak after locking up the NFC West division title against the Rams, the **San Francisco 49ers** enter on a short week looking to maintain control of the NFC’s top playoff seed. Meanwhile, the **Los Angeles Chargers** face a steep primetime test while potentially welcoming back All-Pro safety **Derwin James Jr.** from a lengthy absence since Week 3.
-
-## Final TNF Week 15 Injury Report
-
-- **San Francisco 49ers:** **CB Deommodore Lenoir** (knee) is **OUT**. **WR Mike Evans** (Achilles), **WR Deebo Samuel Sr.** (shoulder), **OL Dominick Puni** (knee), and **LB Dre Greenlaw** (neck) are listed as **Questionable**.
-- **Los Angeles Chargers:** **LB Daiyan Henley** (knee) and **RB Kimani Vidal** (knee) are **OUT**. **S Derwin James Jr.** (hamstring), **WR Tre’ Harris** (back), and **T Travis Burke** (shoulder) are **Questionable**, while **TE David Njoku** (shoulder) carries no game designation.
-
-Follow full AFC and NFC matchups across Week 15 on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) pages.`,
-    authorName: 'Bills vs Packers Editorial Desk',
-    publishedAt: '2026-12-17T04:40:00Z',
-    updatedAt: '2026-12-18T17:15:00Z',
-    imageUrl: '/images/editorial-broadcast-guide.svg',
-    imageAlt: 'December 17 2026 Thursday Night Football 49ers at Chargers Week 15 preview graphic',
-    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
-    sourceName: 'NFL.com, 49ers.com & Chargers.com Week 15 Injury Reports',
-    sourceUrl: 'https://www.nfl.com/',
-    relatedSlugs: [
-      'bills-packers-december-17-2026-week-15-injury-report-tucker-kraft-ir',
-      'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
+      'mike-evans-injury-update-stats-49ers-vs-chargers-december-2026',
+      'bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams',
       'how-to-watch-bills-vs-packers-nfl-broadcast-guide',
-    ],
-  },
-  {
-    slug: 'mnf-jaguars-17-steelers-9-jk-dobbins-td-dante-moore-nfl-draft-update',
-    title: 'J.K. Dobbins Scores in Jaguars 17–9 Win Over Steelers; Dante Moore Bypassing NFL Draft',
-    seoTitle: 'Steelers vs Jaguars (9-17), J.K. Dobbins TD & Dante Moore NFL Draft Update',
-    metaDescription:
-      'Verified December 15, 2026 NFL & football update: J.K. Dobbins scores in Jacksonville’s 17-9 Monday Night Football win over the Steelers, plus Oregon QB Dante Moore’s 2027 decision.',
-    category: 'Bills vs Packers Updates',
-    excerpt:
-      'Running back J.K. Dobbins scored an 8-yard touchdown in his Jaguars debut against the Pittsburgh Steelers (17–9), while Oregon QB Dante Moore announced his return for 2027.',
-    contentMarkdown: `## Monday Night Football: Jaguars 17, Steelers 9 & J.K. Dobbins Debut
-
-The **Jacksonville Jaguars** defeated the **Pittsburgh Steelers** **17–9** on *Monday Night Football* at EverBank Stadium on December 14, 2026, reshaping the AFC playoff standings behind conference-leading **Buffalo Bills (11–2)**.
-
-- **J.K. Dobbins Immediate Impact:** Signed by Jacksonville on December 7 following his December 2 waiver by the Denver Broncos, **J.K. Dobbins** made his Jaguars debut on Monday night and scored an **8-yard rushing touchdown** in the first half while sharing backfield snaps with a returning Bhayshul Tuten.
-- **Pittsburgh Steelers Playoff Race:** The loss leaves the **Steelers** battling in the crowded AFC Wild Card and AFC North standings alongside Cincinnati and Baltimore, giving Buffalo additional breathing room at the top of the AFC seed race.
-
-## NFL Draft Watch: Dante Moore Returning to Oregon for 2027
-
-In major quarterback news ahead of the 2027 NFL Draft cycle, Oregon Ducks quarterback **Dante Moore** announced that he will pass on the NFL draft for a second straight year and return to Oregon for the 2027 college season under newly hired offensive coordinator Chip Kelly. Moore threw for 926 yards, 9 touchdowns, and 0 interceptions across four 2026 starts before a September concussion ended his season.
-
-## Follow Bills, Packers & AFC Standings
-
-Compare the **11–2 Buffalo Bills** and **7–6 Green Bay Packers** against the rest of the AFC/NFC race on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) pages.`,
-    authorName: 'Bills vs Packers Editorial Desk',
-    publishedAt: '2026-12-15T08:58:00Z',
-    updatedAt: '2026-12-15T08:58:00Z',
-    imageUrl: '/images/editorial-broadcast-guide.svg',
-    imageAlt: 'NFL Monday Night Football Steelers vs Jaguars J.K. Dobbins and Dante Moore update graphic',
-    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
-    sourceName: 'NBC Sports, FOX Sports & NFL.com Reports',
-    sourceUrl: 'https://www.nfl.com/',
-    relatedSlugs: [
-      'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
-      'bills-packers-december-15-2026-injury-updates-week-15-outlook',
-      'bills-vs-packers-december-13-2026-lambeau-recap',
-    ],
-  },
-  {
-    slug: 'nfl-week-14-playoff-picture-bills-11-2-packers-tucker-kraft-trending',
-    title: '2026 NFL Playoff Picture After Week 14: Bills Clinch Top Seed Pace, Packers Drop to 7–6',
-    seoTitle: 'NFL Playoff Picture Week 14 (2026): Bills 11-2, Packers 7-6 & MNF Final',
-    metaDescription:
-      'Updated December 15, 2026 NFL playoff standings after Bills 40-37 over Packers and Jaguars 17-9 over Steelers, plus AFC/NFC seeds and Week 15 outlook.',
-    category: 'Bills vs Packers Updates',
-    excerpt:
-      'How Buffalo’s five-straight-TD comeback to 11–2, Green Bay’s slide to 7–6, and Week 14 results shaped the AFC and NFC playoff race entering Week 15.',
-    contentMarkdown: `## AFC & NFC Playoff Impact After Week 14
-
-With four regular-season games left on the 2026 NFL calendar, Week 14 delivered sweeping shifts across both conferences—headlined by the **Buffalo Bills** rallying from 17 points down to beat the **Green Bay Packers** **40–37** at Lambeau Field.
-
-## Buffalo Bills (11–2) Hold AFC No. 1 Seed Pace
-
-Scoring touchdowns on five consecutive possessions after trailing 30–13 in the third quarter, **Josh Allen** (28/34, 256 yards, 4 passing TDs, plus the game-winning 1-yard QB sneak with 21 seconds left) and **James Cook** (117 total yards, 2 TDs) kept Buffalo at **11–2** atop the AFC East and the conference seed race ahead of **Denver (10–3)**, **Cincinnati (9–4)**, **Kansas City (9–4)**, and **Jacksonville** (which beat **Pittsburgh** **17–9** on December 14 Monday Night Football).
-
-## Green Bay Packers (7–6) Wild Card Margin Tightens
-
-Despite **Jordan Love** throwing for 282 yards and 3 touchdowns with zero interceptions (4 total TDs) and **Matthew Golden** hauling in 2 touchdowns, Green Bay fell to **7–6** and slipped a game behind the NFC’s final Wild Card spot—compounded by tight end **Tucker Kraft** (4 catches, 47 yards) exiting with a non-ACL left-knee injury.
-
-## Notable Week 14 NFL Scoreboard & Week 15 Lookahead
-
-- **Bills 40, Packers 37** | **Jaguars 17, Steelers 9 (MNF)** | **49ers 27, Rams 12** | **Bengals 30, Chiefs 20** | **Broncos 24, Jets 22**
-- **Week 15 Ahead:** Buffalo hosts the **Chicago Bears** on Saturday, Dec 19 (8:20 PM ET), while Green Bay hosts the **Miami Dolphins** on Sunday, Dec 20 (1:00 PM ET).`,
-    authorName: 'Bills vs Packers Editorial Desk',
-    publishedAt: '2026-12-15T08:52:00Z',
-    updatedAt: '2026-12-15T08:52:00Z',
-    imageUrl: '/images/editorial-rivalry-history.svg',
-    imageAlt: '2026 NFL Week 14 playoff picture Bills 11-2 and Packers 7-6 standings graphic',
-    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
-    sourceName: 'NFL.com, Packers.com & Fox Sports Week 14 Standings',
-    sourceUrl: 'https://www.nfl.com/',
-    relatedSlugs: [
-      'bills-packers-december-15-2026-injury-updates-week-15-outlook',
-      'bills-vs-packers-december-13-2026-lambeau-recap',
-      'tucker-kraft-packers-tight-end-bills-matchup-update',
-    ],
-  },
-  {
-    slug: 'bills-packers-december-15-2026-injury-updates-week-15-outlook',
-    title: 'Dec 15 NFL Update: Bills-Packers Injury Report, MNF Recap & Week 15 Schedule',
-    seoTitle: 'Dec 15 Update: Bills vs Packers Injuries, Week 15 Schedule & MNF Final',
-    metaDescription:
-      'December 15, 2026 NFL update covering Tucker Kraft and D.J. Moore injury news, Week 14 Monday Night Football final (Jaguars 17, Steelers 9), and Week 15 Bills & Packers matchups.',
-    category: 'Bills vs Packers Updates',
-    excerpt:
-      'Post-Week 14 fallout as Buffalo (11-2) and Green Bay (7-6) turn toward Week 15, including Tucker Kraft’s non-ACL knee update and Monday Night Football results.',
-    contentMarkdown: `## Bills & Packers Post-Week 14 Injury Updates (Dec 14–15, 2026)
-
-Following Buffalo’s dramatic **40–37** Sunday Night Football comeback at Lambeau Field, both clubs issued key roster and injury updates entering Week 15:
-
-- **Green Bay Packers — TE Tucker Kraft:** Exited in the first quarter with a left-knee injury after a tackle from Cole Bishop. Head coach Matt LaFleur confirmed post-game that the injury is **not** an ACL tear, though Kraft’s late-season availability remains uncertain.
-- **Green Bay Packers — CB Brandon Cisse & DT Karl Brooks:** Cisse departed in the first quarter with an ankle injury and Brooks exited before halftime with a knee injury.
-- **Buffalo Bills — WR D.J. Moore:** Landed hard on his right shoulder in the second quarter (avoiding his earlier left SC joint issue) and returned on the next series to finish with 7 catches for 98 yards and a touchdown.
-- **Buffalo Bills — C Connor McGovern & OLB Greg Rousseau:** McGovern left in the second quarter with a rib injury, while Rousseau missed Sunday’s game due to a knee injury.
-
-## Week 14 Monday Night Football Final (Dec 14, 2026)
-
-In Week 14’s Monday Night Football finale at EverBank Stadium, the **Jacksonville Jaguars** defeated the **Pittsburgh Steelers** **17–9**.
-
-## Upcoming Week 15 Schedule
-
-- **Buffalo Bills (11–2) vs. Chicago Bears:** Saturday, December 19, 2026 at 8:20 PM ET — Highmark Stadium, Orchard Park, NY.
-- **Green Bay Packers (7–6) vs. Miami Dolphins:** Sunday, December 20, 2026 at 1:00 PM ET (12:00 PM CT) — Lambeau Field, Green Bay, WI.
-
-Track live kickoffs and updated roster stats on our [NFL Schedule](/nfl-schedule) and [Player Statistics](/player-statistics) pages.`,
-    authorName: 'Bills vs Packers Editorial Desk',
-    publishedAt: '2026-12-15T08:40:00Z',
-    updatedAt: '2026-12-15T08:40:00Z',
-    imageUrl: '/images/editorial-lambeau-clash.svg',
-    imageAlt: 'December 15 2026 Bills vs Packers injury updates and Week 15 NFL preview graphic',
-    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
-    sourceName: 'Official Team Reports & NFL.com Week 15 Schedule',
-    sourceUrl: 'https://www.nfl.com/',
-    relatedSlugs: [
-      'bills-vs-packers-december-13-2026-lambeau-recap',
-      'tucker-kraft-packers-tight-end-bills-matchup-update',
-      'buffalo-bills-vs-green-bay-packers-all-time-series-history',
     ],
   },
   {
@@ -902,7 +659,7 @@ During the December 13, 2026 *Sunday Night Football* matchup (Buffalo Bills 40, 
     sourceName: 'NBC Sports & Official Packers Game Reports',
     sourceUrl: 'https://www.nbcsports.com/',
     relatedSlugs: [
-      'bills-packers-december-15-2026-injury-updates-week-15-outlook',
+      'packers-vs-dolphins-december-20-2026-gameday-jacobs-parsons-brooks-willis',
       'bills-vs-packers-december-13-2026-lambeau-recap',
       'josh-allen-vs-jordan-love-quarterback-matchup-profile',
     ],
@@ -937,7 +694,7 @@ The **Buffalo Bills** (11–2) rallied from a 17-point second-half deficit to de
     sourceName: 'NFL.com, Packers.com & BuffaloBills.com Official Recaps',
     sourceUrl: 'https://www.nfl.com/',
     relatedSlugs: [
-      'bills-packers-december-15-2026-injury-updates-week-15-outlook',
+      'bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams',
       'buffalo-bills-vs-green-bay-packers-all-time-series-history',
       'josh-allen-vs-jordan-love-quarterback-matchup-profile',
     ],

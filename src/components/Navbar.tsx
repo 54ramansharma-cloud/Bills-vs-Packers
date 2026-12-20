@@ -16,7 +16,6 @@ const NAV_LINKS = [
   { href: '/green-bay-packers', label: 'Packers' },
   { href: '/nfl-schedule', label: 'Schedule' },
   { href: '/nfl-news', label: 'NFL News' },
-  { href: '/trending', label: 'Trending' },
 ];
 
 export function Navbar() {

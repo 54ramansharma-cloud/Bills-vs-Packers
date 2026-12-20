@@ -42,7 +42,6 @@ export function Footer() {
               <li><Link href="/green-bay-packers" className="hover:text-skylight-400">Green Bay Packers</Link></li>
               <li><Link href="/nfl-schedule" className="hover:text-skylight-400">NFL Schedule</Link></li>
               <li><Link href="/nfl-news" className="hover:text-skylight-400">NFL News</Link></li>
-              <li><Link href="/trending" className="hover:text-skylight-400">Trending Hub</Link></li>
             </ul>
           </div>
 
