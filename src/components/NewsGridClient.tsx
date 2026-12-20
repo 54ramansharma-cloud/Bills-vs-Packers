@@ -13,11 +13,23 @@ export function NewsGridClient({
   categories,
   showControls = true,
   title = 'Recent NFL News & Analysis',
+  basePath = '/nfl-news',
+  eyebrow = 'Original Sports Reporting',
+  allHref = '/nfl-news',
+  allLabel = 'All NFL News',
+  searchPlaceholder = 'Search Bills vs Packers articles...',
+  searchAriaLabel = 'Search NFL news',
 }: {
   articles: Article[];
   categories: string[];
   showControls?: boolean;
   title?: string;
+  basePath?: string;
+  eyebrow?: string;
+  allHref?: string;
+  allLabel?: string;
+  searchPlaceholder?: string;
+  searchAriaLabel?: string;
 }) {
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [query, setQuery] = useState('');
@@ -50,7 +62,7 @@ export function NewsGridClient({
           <div>
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-crimson-600">
               <Newspaper className="h-4 w-4" />
-              Original Sports Reporting
+              {eyebrow}
             </div>
             <h2 className="mt-1 font-display text-2xl font-extrabold uppercase text-navy-950 sm:text-3xl">
               {title}
@@ -58,10 +70,10 @@ export function NewsGridClient({
           </div>
 
           <Link
-            href="/nfl-news"
+            href={allHref}
             className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-navy-700 hover:text-crimson-600"
           >
-            All NFL News <ArrowRight className="h-4 w-4" />
+            {allLabel} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
 
@@ -76,8 +88,8 @@ export function NewsGridClient({
                   setQuery(e.target.value);
                   setPage(1);
                 }}
-                placeholder="Search Bills vs Packers articles..."
-                aria-label="Search NFL news"
+                placeholder={searchPlaceholder}
+                aria-label={searchAriaLabel}
                 className="w-full rounded-xl border border-sky-200 bg-white py-2.5 pl-9 pr-4 text-sm text-navy-950 placeholder-slate-400 shadow-sm focus:border-navy-700 focus:outline-none"
               />
             </div>
@@ -111,7 +123,7 @@ export function NewsGridClient({
               className="editorial-card group flex flex-col overflow-hidden rounded-2xl transition-colors hover:border-skylight-400"
             >
               <Link
-                href={`/nfl-news/${article.slug}`}
+                href={`${basePath}/${article.slug}`}
                 className="relative block h-44 w-full overflow-hidden bg-navy-950"
               >
                 <Image
@@ -132,7 +144,7 @@ export function NewsGridClient({
                   </span>
                 </div>
                 <h3 className="mt-2 font-display text-xl font-bold leading-snug text-navy-950 group-hover:text-navy-700">
-                  <Link href={`/nfl-news/${article.slug}`}>{article.title}</Link>
+                  <Link href={`${basePath}/${article.slug}`}>{article.title}</Link>
                 </h3>
                 <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
                   {article.excerpt}
@@ -140,7 +152,7 @@ export function NewsGridClient({
                 <div className="mt-4 flex items-center justify-between border-t border-sky-100 pt-3 text-xs text-slate-500">
                   <span>{new Date(article.publishedAt).toLocaleDateString()}</span>
                   <Link
-                    href={`/nfl-news/${article.slug}`}
+                    href={`${basePath}/${article.slug}`}
                     className="inline-flex items-center gap-1 font-bold text-navy-700 hover:text-crimson-600"
                   >
                     Read Article <ArrowRight className="h-3.5 w-3.5" />

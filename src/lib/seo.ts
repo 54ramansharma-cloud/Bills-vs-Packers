@@ -147,7 +147,7 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
   };
 }
 
-export function articleJsonLd(article: Article) {
+export function articleJsonLd(article: Article, basePath = '/nfl-news') {
   const siteUrl = getSiteUrl();
   return {
     '@context': 'https://schema.org',
@@ -177,7 +177,7 @@ export function articleJsonLd(article: Article) {
     image: [`${siteUrl}${article.imageUrl}`],
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `${siteUrl}/nfl-news/${article.slug}`,
+      '@id': `${siteUrl}${basePath}/${article.slug}`,
     },
   };
 }
