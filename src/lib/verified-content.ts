@@ -423,6 +423,85 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams',
+    title: 'Bears 14, Bills 9: Verified Box Score, Josh Allen & D.J. Moore Stats from Highmark Stadium',
+    seoTitle: 'Bears 14, Bills 9 Final Score & Stats | Saturday Week 15 Recap (Dec 19, 2026)',
+    metaDescription:
+      'Verified December 19, 2026 NFL Saturday final: Chicago Bears (12-2) defeated the Buffalo Bills (11-3) 14-9 at Highmark Stadium. Full scoring summary, Josh Allen & Caleb Williams stats, plus Seahawks 25-17 Eagles.',
+    category: 'Buffalo Bills',
+    excerpt:
+      'Chicago held Buffalo scoreless in the second half for a 14–9 road win behind Kyle Monangai and Caleb Williams rushing scores, dropping the Bills to 11–3 despite 109 receiving yards from D.J. Moore.',
+    contentMarkdown: `## Saturday Night Final: Chicago Bears 14, Buffalo Bills 9
+
+In a low-scoring Week 15 clash between two **11–2** contenders at Highmark Stadium on **December 19, 2026**, the **Chicago Bears** (**12–2**) edged the **Buffalo Bills** (**11–3**) **14–9** after pitching a scoreless second half.
+
+## Scoring Summary (All Points in First Half)
+
+- **Q1 — CHI:** **Kyle Monangai** 18-yard rushing touchdown (PAT good) — Bears 7, Bills 0
+- **Q1 — CHI:** **Caleb Williams** 24-yard rushing touchdown (PAT good) — Bears 14, Bills 0
+- **Q1 — BUF:** **Josh Allen** 22-yard touchdown pass to **D.J. Moore** (Tyler Bass extra point missed) — Bears 14, Bills 6
+- **Q2 — BUF:** **Tyler Bass** 37-yard field goal — Bears 14, Bills 9
+- **Q3 & Q4:** Scoreless across both halves; **14–9 Final**.
+
+## Verified Team & Player Statistics
+
+- **Team Totals:** Chicago **324 total yards** (231 passing, 93 rushing, 14 first downs, 0 turnovers) | Buffalo **172 total yards** (120 passing, 52 rushing, 7 first downs, 1 turnover).
+- **Josh Allen (BUF QB):** Completed **7-of-10 passes for 120 yards, 1 TD, and 1 INT**; **D.J. Moore** led Buffalo with **5 catches for 109 yards and 1 TD**, and **James Cook** had **6 carries for 27 yards**. EDGE **Greg Rousseau** (knee) was inactive for a second straight week.
+- **Caleb Williams (CHI QB):** Went **12-of-19 for 231 passing yards** plus his **24-yard rushing TD**; **Kyle Monangai** rushed 8 times for 38 yards and 1 TD; **Rome Odunze** caught 3 passes for 69 yards.
+- **Other Saturday NFL Result:** In Philadelphia, the **Seattle Seahawks** defeated the **Philadelphia Eagles** **25–17** at Lincoln Financial Field.
+
+Check today’s Sunday Packers vs Dolphins gameday status and full schedules on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) pages.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-20T03:20:00Z',
+    updatedAt: '2026-12-20T03:20:00Z',
+    imageUrl: '/images/editorial-qb-duel.svg',
+    imageAlt: 'December 19 2026 Chicago Bears 14 Buffalo Bills 9 final box score recap graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'NFL.com, FOX Sports, SI & WGRZ Box Score',
+    sourceUrl: 'https://www.nfl.com/',
+    relatedSlugs: [
+      'packers-vs-dolphins-december-20-2026-gameday-jacobs-parsons-brooks-willis',
+      'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
+      'bills-vs-packers-december-13-2026-lambeau-recap',
+    ],
+  },
+  {
+    slug: 'packers-vs-dolphins-december-20-2026-gameday-jacobs-parsons-brooks-willis',
+    title: 'Dec 20 Gameday Update: Packers Clear Josh Jacobs & Micah Parsons vs Dolphins; Karl Brooks to IR',
+    seoTitle: 'Packers vs Dolphins Gameday (Dec 20): Jacobs & Parsons Cleared, Karl Brooks to IR',
+    metaDescription:
+      'Verified December 20, 2026 Packers vs Dolphins gameday update at Lambeau Field (1:00 PM ET): Josh Jacobs and Micah Parsons cleared to play, Karl Brooks placed on IR, and Malik Willis questionable/expected to activate.',
+    category: 'Green Bay Packers',
+    excerpt:
+      'Ahead of today’s 1:00 PM ET kickoff at Lambeau Field, Green Bay cleared RB Josh Jacobs and EDGE Micah Parsons, placed DT Karl Brooks on IR, and prepares to face questionable Dolphins QB Malik Willis.',
+    contentMarkdown: `## Sunday Gameday at Lambeau Field: Dolphins at Packers (Dec 20, 2026 — 1:00 PM ET)
+
+The **Green Bay Packers (7–6)** host the **Miami Dolphins** this afternoon at **1:00 PM ET (12:00 PM CT)** at **Lambeau Field**, looking to stay alive in the NFC Wild Card race with updated final injury clearances:
+
+- **RB Josh Jacobs (Cleared — No Designation):** After dealing with finger, quad, and illness designations mid-week, Jacobs returned to Friday practice and was officially cleared with **no injury designation** for Sunday.
+- **EDGE Micah Parsons (Cleared — No Designation):** Limited earlier in the week with a knee issue, Parsons cleared the final injury report and is available to play.
+- **DT Karl Brooks (Injured Reserve):** Suffered a knee injury late in Week 14 against Buffalo and missed practice all week; Green Bay ruled him out and placed him on **Injured Reserve**, ending his regular season alongside tight end **Tucker Kraft** (IR, MCL tear).
+
+## Miami Dolphins QB Status: Malik Willis Tracking to Start
+
+- **QB Malik Willis (Questionable — Groin):** Limited throughout the week while returning from Injured Reserve, Willis carries an official **Questionable** tag, with pre-game reports indicating Miami plans to activate him off IR to start against his former club at Lambeau Field.
+
+Check live Lambeau Field temperatures, wind speeds, and official kickoff details on our [Match Preview](/match-preview) and [NFL Schedule](/nfl-schedule) pages.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-20T03:18:00Z',
+    updatedAt: '2026-12-20T03:18:00Z',
+    imageUrl: '/images/editorial-lambeau-clash.svg',
+    imageAlt: 'December 20 2026 Green Bay Packers vs Miami Dolphins Lambeau Field gameday update',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'Packers.com, SI & NFL.com Week 15 Final Injury Report',
+    sourceUrl: 'https://www.packers.com/',
+    relatedSlugs: [
+      'bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams',
+      'bills-bears-packers-dolphins-december-18-2026-week-15-final-injury-report',
+      'lambeau-field-stadium-weather-gameday-guide',
+    ],
+  },
+  {
     slug: 'mike-evans-injury-update-stats-49ers-vs-chargers-december-2026',
     title: 'Mike Evans Injury Update & Stats After 49ers 31–21 Win Over Los Angeles Chargers',
     seoTitle: 'Mike Evans Injury Update & Stats: Left Achilles Exit vs Chargers (Dec 2026)',

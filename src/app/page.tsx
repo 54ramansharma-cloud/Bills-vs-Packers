@@ -54,7 +54,7 @@ const MATCHUP_FAQS = [
   {
     question: 'When do the Buffalo Bills and Green Bay Packers play in Week 15?',
     answer:
-      'In Week 15 of the 2026 NFL season, the Buffalo Bills (11–2) host the Chicago Bears (11–2) on Saturday, December 19, 2026 at 8:20 PM ET (CBS), and the Green Bay Packers (7–6) host the Miami Dolphins on Sunday, December 20, 2026 at 1:00 PM ET.',
+      'In Week 15 of the 2026 NFL season, the Chicago Bears (12–2) defeated the Buffalo Bills (11–3) 14–9 on Saturday, December 19 at Highmark Stadium, while the Green Bay Packers (7–6) host the Miami Dolphins today, Sunday, December 20, 2026 at 1:00 PM ET at Lambeau Field with Josh Jacobs and Micah Parsons cleared to play.',
   },
 ];
 

@@ -5,9 +5,9 @@ import { PageHeader } from '@/components/PageHeader';
 import { NewsGridClient } from '@/components/NewsGridClient';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Trending NFL News, Mike Evans, Chargers & Bills 40-37',
+  title: 'Trending NFL News: Bears 14-9 Bills, Packers Gameday & Bills 40-37',
   description:
-    'Verified December 18, 2026 NFL news: Mike Evans injury update and 106-yard TNF stats, Los Angeles Chargers vs 49ers 21-31 recap & Week 16 schedule, Bills vs Bears, Packers vs Dolphins, and Bills 40-37.',
+    'Verified December 20, 2026 NFL news: Chicago Bears 14, Buffalo Bills 9 Saturday box score, Seahawks 25-17 Eagles, Packers vs Dolphins gameday status (Josh Jacobs & Micah Parsons cleared, Karl Brooks to IR), and Mike Evans injury update.',
   path: '/nfl-news',
 });
 
