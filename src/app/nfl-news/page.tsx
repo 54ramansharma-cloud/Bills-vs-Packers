@@ -5,9 +5,9 @@ import { PageHeader } from '@/components/PageHeader';
 import { NewsGridClient } from '@/components/NewsGridClient';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Trending NFL News: Bears 14-9 Bills, Packers Gameday & Bills 40-37',
+  title: 'Trending NFL News: Bears 14-9 Bills, Joe Milton, Eagles & Packers Gameday',
   description:
-    'Verified December 20, 2026 NFL news: Chicago Bears 14, Buffalo Bills 9 Saturday box score, Seahawks 25-17 Eagles, Packers vs Dolphins gameday status (Josh Jacobs & Micah Parsons cleared, Karl Brooks to IR), and Mike Evans injury update.',
+    'Verified December 20, 2026 NFL news: Bears 14, Bills 9 box score (Kyle Monangai, D.J. Moore, Dillon Thieneman), Joe Milton ankle injury & 4-10 Eagles standings, J.J. Watt, Russell Wilson, Hailee Steinfeld, and Packers vs Dolphins gameday.',
   path: '/nfl-news',
 });
 

@@ -5,9 +5,9 @@ import { PageHeader } from '@/components/PageHeader';
 import { NewsGridClient } from '@/components/NewsGridClient';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Trending Hub: Multi-Sport, Movies & World Updates',
+  title: 'Trending Hub: CFP, NBA, NHL, Movies & World Updates',
   description:
-    'Verified December 18, 2026 trending news hub covering Hawks vs Nuggets, Real Madrid, UConn vs FAU, Rory McIlroy, Roberto Martinez, Avengers: Doomsday ending & post-credits, Netflix/Disney+ movies, and global headlines.',
+    'Verified December 20, 2026 trending hub covering CFP First Round (Miami 14-3 Texas Tech, Texas 44-18 Boise State), SFA vs Montana State, Gary Trent Jr. Bucks penalty, Mavericks 126-101 Bulls, Lakers vs Nuggets, Supreme Court, and Avengers: Doomsday.',
   path: '/trending',
 });
 

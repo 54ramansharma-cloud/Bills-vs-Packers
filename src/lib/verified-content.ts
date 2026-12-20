@@ -423,6 +423,48 @@ export const ARTICLE_CATEGORIES = [
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'joe-milton-injury-eagles-nfl-standings-jj-watt-russell-wilson-dec-20',
+    title:
+      'Dec 20 NFL Update: Joe Milton Injury, Eagles Standings (4–10), J.J. Watt, Russell Wilson & Hailee Steinfeld',
+    seoTitle:
+      'Joe Milton Injury, Eagles NFL Standings, J.J. Watt, Russell Wilson & Hailee Steinfeld',
+    metaDescription:
+      'Verified December 20, 2026 NFL news: Eagles QB Joe Milton III suffers left ankle injury vs Seahawks (X-rays negative) as Philadelphia falls to 4-10, J.J. Watt CBS lead analyst update, Russell Wilson broadcasting pivot, and Hailee Steinfeld & Josh Allen notes.',
+    category: 'Bills vs Packers Updates',
+    excerpt:
+      'Eagles QB Joe Milton III exited Q4 on a cart with negative X-rays as Philadelphia dropped to 4–10 against Seattle, alongside CBS analyst J.J. Watt, Russell Wilson, and Josh Allen–Hailee Steinfeld updates.',
+    contentMarkdown: `## Joe Milton III Injury Update & Eagles NFL Standings (4–10)
+
+During Saturday’s **Seattle Seahawks 25, Philadelphia Eagles 17** contest at Lincoln Financial Field on December 19, 2026, Eagles quarterback **Joe Milton III** suffered a fourth-quarter **left ankle injury** when tackled by Seahawks defensive tackle Byron Murphy II.
+
+- **Injury Status:** Milton was carted off and left the locker room on crutches, though post-game X-rays indicated **nothing was broken**.
+- **Philadelphia Eagles NFL Standings:** Following a seven-game losing streak and the mid-October loss of franchise quarterback Jalen Hurts to a season-ending medical condition, Nick Sirianni’s Eagles stand at **4–10**, fourth in the NFC East and eliminated from postseason contention.
+
+## J.J. Watt & Russell Wilson NFL Media Updates
+
+- **J.J. Watt (CBS Sports):** After signing a multi-year extension, **J.J. Watt** serves as CBS Sports’ permanent lead NFL game analyst alongside Jim Nantz and Tracy Wolfson—calling high-profile December matchups including Bills–Bears and speaking on referee pacing and accountability.
+- **Russell Wilson:** Following his stint with the New York Giants, veteran quarterback **Russell Wilson** stepped back from NFL comeback rumors in December 2026 while pivoting toward media/broadcasting roles including work with CBS Sports.
+
+## Hailee Steinfeld & Buffalo Bills QB Josh Allen
+
+Actress **Hailee Steinfeld** celebrated her 30th birthday on December 11, 2026, before making a surprise trip to Lambeau Field to support husband and Buffalo Bills quarterback **Josh Allen** during Buffalo’s dramatic 40–37 Week 14 win over Green Bay.
+
+Track Buffalo’s Week 15 box score ([Bears 14, Bills 9](/nfl-news/bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams)) and league matchups on our [NFL Schedule](/nfl-schedule) page.`,
+    authorName: 'Bills vs Packers Editorial Desk',
+    publishedAt: '2026-12-20T03:32:00Z',
+    updatedAt: '2026-12-20T03:32:00Z',
+    imageUrl: '/images/editorial-broadcast-guide.svg',
+    imageAlt: 'December 20 2026 NFL Joe Milton injury Eagles standings J.J. Watt Russell Wilson graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers Portal',
+    sourceName: 'NBC Sports, Washington Post, CBS Sports & ClutchPoints',
+    sourceUrl: 'https://www.nbcsports.com/',
+    relatedSlugs: [
+      'bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams',
+      'packers-vs-dolphins-december-20-2026-gameday-jacobs-parsons-brooks-willis',
+      'bills-vs-packers-december-13-2026-lambeau-recap',
+    ],
+  },
+  {
     slug: 'bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams',
     title: 'Bears 14, Bills 9: Verified Box Score, Josh Allen & D.J. Moore Stats from Highmark Stadium',
     seoTitle: 'Bears 14, Bills 9 Final Score & Stats | Saturday Week 15 Recap (Dec 19, 2026)',
@@ -447,7 +489,7 @@ In a low-scoring Week 15 clash between two **11–2** contenders at Highmark Sta
 
 - **Team Totals:** Chicago **324 total yards** (231 passing, 93 rushing, 14 first downs, 0 turnovers) | Buffalo **172 total yards** (120 passing, 52 rushing, 7 first downs, 1 turnover).
 - **Josh Allen (BUF QB):** Completed **7-of-10 passes for 120 yards, 1 TD, and 1 INT**; **D.J. Moore** led Buffalo with **5 catches for 109 yards and 1 TD**, and **James Cook** had **6 carries for 27 yards**. EDGE **Greg Rousseau** (knee) was inactive for a second straight week.
-- **Caleb Williams (CHI QB):** Went **12-of-19 for 231 passing yards** plus his **24-yard rushing TD**; **Kyle Monangai** rushed 8 times for 38 yards and 1 TD; **Rome Odunze** caught 3 passes for 69 yards.
+- **Caleb Williams & Bears Defense:** **Caleb Williams** went **12-of-19 for 231 passing yards** plus his **24-yard rushing TD**; **Kyle Monangai** rushed 8 times for 38 yards and 1 TD; **Rome Odunze** caught 3 passes for 69 yards. Chicago rookie safety **Dillon Thieneman** suffered a concussion after making a controversial interception off Josh Allen and hitting the turf hard. CBS Sports lead analyst **J.J. Watt** called the matchup alongside Jim Nantz and Tracy Wolfson.
 - **Other Saturday NFL Result:** In Philadelphia, the **Seattle Seahawks** defeated the **Philadelphia Eagles** **25–17** at Lincoln Financial Field.
 
 Check today’s Sunday Packers vs Dolphins gameday status and full schedules on our [NFL Schedule](/nfl-schedule) and [Team Comparison](/team-comparison) pages.`,

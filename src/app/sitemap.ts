@@ -3,7 +3,7 @@ import { ARTICLES } from '@/lib/verified-content';
 import { TRENDING_ARTICLES } from '@/lib/trending-hub';
 import { getSiteUrl } from '@/lib/seo';
 
-const CONTENT_LAST_MODIFIED = new Date('2026-12-20T03:22:00Z');
+const CONTENT_LAST_MODIFIED = new Date('2026-12-20T03:35:00Z');
 const POLICY_LAST_MODIFIED = new Date('2026-12-14T12:00:00Z');
 
 const PUBLIC_ROUTES: {

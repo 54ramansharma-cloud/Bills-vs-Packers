@@ -9,6 +9,117 @@ export const TRENDING_CATEGORIES = [
 
 export const TRENDING_ARTICLES: Article[] = [
   {
+    slug: 'cfp-miami-14-texas-tech-3-texas-44-boise-state-18-sfa-montana-state',
+    title:
+      'CFP First Round: Miami Beats Texas Tech 14–3, Texas Routs Boise State 44–18 & SFA Advances',
+    seoTitle:
+      'Texas Tech vs Miami FL (3-14), Boise State vs Texas (18-44), SFA vs Montana State & Katy vs Allen',
+    metaDescription:
+      'Verified December 19–20, 2026 college football scores: Miami 14, Texas Tech 3 (Tommy Castellanos TRO, Jesse Palmer broadcast), Texas 44, Boise State 18, Stephen F. Austin 14, Montana State 12, plus Katy vs Allen UIL update.',
+    category: 'Multi-Sport',
+    excerpt:
+      'Miami held Texas Tech to 3 points and Texas rolled past Boise State 44–18 in Saturday’s CFP First Round, while Stephen F. Austin edged Montana State 14–12 in the FCS Semifinals.',
+    contentMarkdown: `## College Football Playoff First Round Finals (Dec 19, 2026)
+
+- **Miami (FL) 14, Texas Tech 3 (Hard Rock Stadium):** Miami’s defense shut down Texas Tech to advance to face **Utah** in the next CFP round. Red Raiders quarterback **Tommy Castellanos** played after receiving a December 17–18 temporary restraining order (TRO) in Texas against NCAA eligibility rules, with **Jesse Palmer** and Joe Tessitore calling the telecast.
+- **Texas Longhorns 44, Boise State Broncos 18 (DKR–Texas Memorial Stadium):** Texas pulled away behind a balanced offensive surge to set up a quarterfinal matchup with **Wake Forest**.
+
+## NCAA Division I FCS Semifinals & Texas High School Championship
+
+- **Stephen F. Austin (SFA) 14, Montana State 12:** SFA earned a gritty two-point semifinal victory to advance in the FCS bracket.
+- **UIL Class 6A Division I State Championship (Katy vs Allen):** Played Saturday night, December 19 at AT&T Stadium in Arlington, TX, with official post-game statistical summaries finalizing overnight.
+
+For Sunday’s NFL action, check [Packers vs Dolphins Gameday](/nfl-news/packers-vs-dolphins-december-20-2026-gameday-jacobs-parsons-brooks-willis) and [Bears 14, Bills 9](/nfl-news/bears-14-bills-9-december-19-2026-recap-josh-allen-caleb-williams).`,
+    authorName: 'Talkies Trending Editorial Desk',
+    publishedAt: '2026-12-20T03:35:00Z',
+    updatedAt: '2026-12-20T03:35:00Z',
+    imageUrl: '/images/editorial-lambeau-clash.svg',
+    imageAlt: 'December 19 2026 College Football Playoff Texas Tech vs Miami Texas vs Boise State graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers / Talkies Portal',
+    sourceName: 'SI, Vavel, CBS Sports & LA Times',
+    sourceUrl: 'https://www.si.com/',
+    relatedSlugs: [
+      'nba-gary-trent-jr-bucks-penalty-mavericks-bulls-lakers-nuggets-nhl',
+      'supreme-court-maritime-boat-rescue-st-louis-cardinals-dec-20',
+      'hawks-122-nuggets-115-real-madrid-uconn-fau-kasimpasa-fenerbahce',
+    ],
+  },
+  {
+    slug: 'nba-gary-trent-jr-bucks-penalty-mavericks-bulls-lakers-nuggets-nhl',
+    title:
+      'NBA Fines Bucks Over Gary Trent Jr., Mavs 126–101 Bulls, Plus Lakers–Nuggets, CBB & NHL Updates',
+    seoTitle:
+      'Gary Trent Jr Bucks Penalty, Bulls vs Mavericks (101-126), Lakers vs Nuggets & CBB/NHL Slate',
+    metaDescription:
+      'Verified December 19–20, 2026 basketball and hockey updates: NBA strips Bucks picks and voids Gary Trent Jr contract over cap circumvention, Cooper Flagg scores 48 in Mavericks 126-101 win over Bulls, Lakers vs Nuggets, Arkansas vs Arizona, South Carolina vs UCLA, Creighton & Sharks vs Canucks.',
+    category: 'Multi-Sport',
+    excerpt:
+      'The NBA hit Milwaukee with $15M in fines, lost first-round picks, and voided Gary Trent Jr.’s deal, while Cooper Flagg’s 48 points lifted Dallas past Chicago 126–101.',
+    contentMarkdown: `## NBA Shockwave: Gary Trent Jr. & Milwaukee Bucks Cap Penalty (Dec 19–20)
+
+The NBA issued sweeping sanctions against the **Milwaukee Bucks** for salary cap circumvention tied to guard **Gary Trent Jr.**’s contract—fining Milwaukee **$15 million**, stripping its **2031 and 2032 first-round draft picks**, suspending GM Jon Horst, and voiding the remaining years of Trent’s four-year, $64 million deal (leaving him a free agent after this season while the cap charge remains).
+
+## NBA Saturday Slate (Dec 19, 2026)
+
+- **Dallas Mavericks 126, Chicago Bulls 101:** At American Airlines Center, **Cooper Flagg** erupted for **48 points** to power Dallas past Chicago.
+- **Los Angeles Lakers vs Denver Nuggets:** Marquee Western Conference showdown tipping off December 19, 2026 between two playoff contenders.
+
+## NCAA Basketball & NHL Notes
+
+- **Men’s & Women’s College Basketball:** Saturday’s slate featured **Arkansas vs Arizona**, **South Carolina vs UCLA**, and Big East conference action with **Creighton** facing Villanova.
+- **NHL (San Jose Sharks vs Vancouver Canucks):** Following San Jose’s 5–2 win over Vancouver on December 14, the **Sharks** and **Canucks** returned to the December 19 hockey calendar at Rogers Arena.`,
+    authorName: 'Talkies Trending Editorial Desk',
+    publishedAt: '2026-12-20T03:34:00Z',
+    updatedAt: '2026-12-20T03:34:00Z',
+    imageUrl: '/images/editorial-rivalry-history.svg',
+    imageAlt: 'December 20 2026 NBA Gary Trent Jr Mavericks Bulls Lakers Nuggets CBB NHL graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers / Talkies Portal',
+    sourceName: 'The Guardian, Front Office Sports, Vavel & StatMuse',
+    sourceUrl: 'https://www.theguardian.com/',
+    relatedSlugs: [
+      'cfp-miami-14-texas-tech-3-texas-44-boise-state-18-sfa-montana-state',
+      'hawks-122-nuggets-115-real-madrid-uconn-fau-kasimpasa-fenerbahce',
+      'supreme-court-maritime-boat-rescue-st-louis-cardinals-dec-20',
+    ],
+  },
+  {
+    slug: 'supreme-court-maritime-boat-rescue-st-louis-cardinals-dec-20',
+    title:
+      'Dec 20 Headlines: Supreme Court Docket, Maritime Boat Rescue Ops & St. Louis Cardinals Offseason',
+    seoTitle:
+      'Supreme Court of the United States Docket, Boat Rescue News & St. Louis Cardinals Update',
+    metaDescription:
+      'Verified December 19–20, 2026 news roundup: Supreme Court of the United States December 2026 docket actions, U.S. Coast Guard Eastern Pacific boat rescue and Indian Navy interdiction, plus St. Louis Cardinals & Adam Wainwright news.',
+    category: 'World & Headlines',
+    excerpt:
+      'Verified roundup covering the Supreme Court’s December 2026 docket ahead of the winter recess, Saturday’s maritime boat rescue and interdiction updates, and St. Louis Cardinals offseason headlines.',
+    contentMarkdown: `## Supreme Court of the United States (December 2026 Docket)
+
+Entering its winter recess after concluding early-December sittings (including *International Partners for Ethical Care v. Ferguson* and Department of Homeland Security cases), the **Supreme Court of the United States** drew national attention after declining petitions involving school Ten Commandments displays and transgender athlete restrictions while granting review on major upcoming cases covering large-capacity magazine bans and E. Jean Carroll’s defamation suit involving Donald Trump. Separately, on December 19, 2026, the Supreme Court of India constituted a special three-judge bench commission on Vantara animal welfare oversight in Jamnagar.
+
+## Maritime Boat & Naval Interdiction Updates (Dec 19, 2026)
+
+- **Eastern Pacific Vessel Rescue:** Joint Task Force Western Hemisphere conducted a strike on an alleged drug-smuggling low-profile vessel, with three survivors rescued via a commercial vessel and the **U.S. Coast Guard**.
+- **Indian Ocean Interdiction:** The Indian Navy intercepted a dhow off Mauritius, seizing roughly 360 kg of crystal methamphetamine.
+
+## St. Louis Cardinals & Baseball Offseason Note
+
+While the **St. Louis Cardinals** continue routine winter roster planning, former long-time Cardinals pitching ace **Adam Wainwright** made entertainment news this week after being announced as a celebrity contestant on NBC’s upcoming *The Voice: Celebrity* (premiering February 2027).`,
+    authorName: 'Talkies Trending Editorial Desk',
+    publishedAt: '2026-12-20T03:33:00Z',
+    updatedAt: '2026-12-20T03:33:00Z',
+    imageUrl: '/images/editorial-broadcast-guide.svg',
+    imageAlt: 'December 20 2026 Supreme Court maritime boat rescue and St. Louis Cardinals news graphic',
+    imageCredit: 'Original editorial graphic — Bills vs Packers / Talkies Portal',
+    sourceName: 'SCOTUSblog, SupremeCourt.gov, Al Jazeera & The Hindu',
+    sourceUrl: 'https://www.scotusblog.com/',
+    relatedSlugs: [
+      'luigi-mangione-richard-allen-tommy-tuberville-dec-18-news',
+      'cfp-miami-14-texas-tech-3-texas-44-boise-state-18-sfa-montana-state',
+      'nba-gary-trent-jr-bucks-penalty-mavericks-bulls-lakers-nuggets-nhl',
+    ],
+  },
+  {
     slug: 'hawks-122-nuggets-115-real-madrid-uconn-fau-kasimpasa-fenerbahce',
     title:
       'Atlanta Hawks 122, Denver Nuggets 115; Real Madrid Win 3–1, Plus UConn vs FAU & Fenerbahçe Updates',
